@@ -6,18 +6,23 @@ A community-maintained civic transparency and public services portal for the **M
 
 ## Features
 
-- **Citizen's Charter & Services Directory (`/services`)** — Searchable municipal frontline services, requirements, fees, processing times, and direct links to official e-services (iBPLS Online Business Permits, ModernDMS).
-- **Budget & Procurement Transparency (`/budget`)** — FY 2025 (₱651.58M) and FY 2026 (₱711.38M) Annual Budget breakdown (General Fund & Special Economic Enterprise), SOMA 2026 major grants/projects, COA audit status, and 2026 Notices of Award / Invitations to Bid / Supplemental APP.
-- **Officials & 77 Barangays Directory (`/government`)** — Executive leadership, 2025–2028 Sangguniang Bayan members with committee assignments, all 30 Department Heads with office contacts, and all 77 Barangays across 9 districts with Barangay & SK Chairmen.
-- **Ordinances & Executive Orders (`/ordinances`)** — Searchable legislative issuances and 2025–2026 Executive Orders linked to official `bayambang.gov.ph` records.
-- **Projects, Profile & Heritage (`/projects`)** — Bayambang Poverty Reduction Action Plan (BPRP 2018–2028) impact metrics, major infrastructure and agricultural modernization projects, and local history/tourism landmarks.
-- **Hotlines, Contact & BetterLGU Checklist (`/contact`)** — Municipal Hall & emergency hotlines, rate-limited citizen feedback intake template, and BetterLGU Directory readiness checklist.
+Information architecture follows the [Better Los Baños starter](https://github.com/BetterLosBanos/betterlb) (`config/lgu.config.json`, directory JSON, citizens charter, services by category). Bayambang facts stay in `src/data/*.ts`. `npm run export:data` (also run by `npm run build`) writes the template JSON from those files. Missing facts are labeled `Placeholder`.
+
+- **Services (`/services`)** — Citizen’s charter entries with requirements, fees, and steps where the current records include them, plus iBPLS and ModernDMS links.
+- **Government (`/government`)** — Elected officials, 30 departments, and all 77 barangays.
+- **OpenLGU (`/openlgu`)** — Ordinances and executive orders already compiled here. Resolutions are not in the current records.
+- **Transparency (`/transparency`)** — FY 2025 (₱651.58M) and FY 2026 (₱711.38M) budgets, SOMA allocations, procurement notices, and local projects.
+- **Statistics (`/statistics`)** — Population, land area, poverty figures, and published awards already on file.
+- **Heritage (`/tourism`)**, **About**, **Contact**, and client-side **Search (`/search`)** using Fuse.js.
+- Older paths `/budget`, `/ordinances`, and `/projects` redirect to the sections above.
 
 ## Tech Stack
 
 - **React 19** + **TypeScript** + **Vite**
-- **Tailwind CSS v4** with BetterGov.ph `ed-*` design tokens
-- **React Router v7** & **Lucide Icons**
+- **Tailwind CSS v4** and **@bettergov/kapwa** (the starter’s design system)
+- **React Router v7**, **Fuse.js**, and **Lucide Icons**
+
+Not wired in this build, because they need services or secrets this static portal does not have: Cloudflare D1, Meilisearch, Playwright, live PhilGEPS/DPWH indexes, weather, and forex.
 - Static-site friendly — deploys free to **Vercel**, **Netlify**, or **GitHub Pages** with no custom domain required (`*.vercel.app` / `*.netlify.app` / `*.github.io`).
 
 ## Local Development

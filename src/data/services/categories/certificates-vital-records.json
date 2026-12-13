@@ -1,0 +1,92 @@
+[
+  {
+    "service": "Official Document Tracking & Records Request (ModernDMS)",
+    "slug": "document-management-system",
+    "type": "information",
+    "description": "Track incoming and outgoing municipal communications, requests, permits, and endorsement letters routed across LGU Bayambang departments.",
+    "url": "https://moderndms.bayambang.gov.ph",
+    "onlineLabel": "Open ModernDMS Portal",
+    "officeSlug": [
+      "information-and-communication-technology-office"
+    ],
+    "office": "Information & Communications Technology Office (ICTO)",
+    "officeHead": "Ricky Bulalakaw",
+    "contact": "ict@bayambang.gov.ph · (075) 633-0000",
+    "category": {
+      "name": "Certificates & Vital Records",
+      "slug": "certificates-vital-records"
+    },
+    "steps": [
+      "Open the Bayambang ModernDMS portal.",
+      "Sign in or enter your assigned document tracking code.",
+      "Monitor real-time routing status across offices."
+    ],
+    "requirements": [
+      "Document Tracking / Reference Number",
+      "Valid ID (when claiming physical released documents)"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "Real-time online tracking",
+      "fee": "Free online tracking",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "2"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  },
+  {
+    "service": "Birth, Marriage & Death Certificates / Marriage License",
+    "slug": "civil-registry-lcro",
+    "type": "transaction",
+    "description": "Registration of vital events, issuance of local certified true copies, delayed registration, correction of clerical errors (R.A. 9048 / 10172), and marriage license processing.",
+    "url": null,
+    "onlineLabel": null,
+    "officeSlug": [
+      "local-civil-registry-office"
+    ],
+    "office": "Local Civil Registry Office (LCRO)",
+    "officeHead": "Ismael Malicdem Jr.",
+    "contact": "(075) 633-1018 · malicdemi@bayambang.gov.ph",
+    "category": {
+      "name": "Certificates & Vital Records",
+      "slug": "certificates-vital-records"
+    },
+    "steps": [
+      "Proceed to LCRO Window at Municipal Hall with complete details.",
+      "Fill out request or registration verification slip.",
+      "Pay assessed certification fee at the Municipal Treasury Office.",
+      "Claim certified copy or registration receipt at LCRO."
+    ],
+    "requirements": [
+      "Valid government-issued ID of requester or authorization letter",
+      "Certificate of Live Birth / Marriage / Death details (full name, date, parents)",
+      "Pre-Marriage Counseling Certificate & CENOMAR (for marriage license)"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "15–30 minutes (certified true copy); 10-day posting for marriage license",
+      "fee": "Standard municipal certification fees apply",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "3"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

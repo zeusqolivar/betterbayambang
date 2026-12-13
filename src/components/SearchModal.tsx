@@ -10,7 +10,9 @@ import {
   X,
   ArrowRight,
 } from 'lucide-react';
+import Fuse from 'fuse.js';
 import { MUNICIPAL_SERVICES } from '../data/services';
+import { slugify } from '../lib/slug';
 import { DEPARTMENT_HEADS, SANGGUNIANG_BAYAN_MEMBERS } from '../data/officials';
 import { BARANGAYS } from '../data/barangays';
 import { ISSUANCES } from '../data/ordinances';
@@ -58,7 +60,7 @@ export default function SearchModal({ isOpen, onClose, initialQuery = '' }: Sear
       title: s.title,
       subtitle: `${s.office} · ${s.category}`,
       category: 'Service',
-      path: `/services?q=${encodeURIComponent(s.title)}`,
+      path: `/services/${s.id}`,
     }));
     const officials: SearchResult[] = [
       ...SANGGUNIANG_BAYAN_MEMBERS.map((m) => ({
@@ -66,14 +68,14 @@ export default function SearchModal({ isOpen, onClose, initialQuery = '' }: Sear
         title: m.name,
         subtitle: `${m.role} · ${m.committees[0] ?? 'Sangguniang Bayan'}`,
         category: 'Official' as const,
-        path: `/government?tab=legislative&q=${encodeURIComponent(m.name)}`,
+        path: `/government/elected-officials`,
       })),
       ...DEPARTMENT_HEADS.map((d) => ({
         id: `dept-${d.abbr}-${d.name}`,
         title: `${d.name} (${d.abbr})`,
         subtitle: `${d.title} · ${d.office}`,
         category: 'Official' as const,
-        path: `/government?tab=departments&q=${encodeURIComponent(d.office)}`,
+        path: `/government/departments/${slugify(d.office)}`,
       })),
     ];
     const barangays: SearchResult[] = BARANGAYS.map((b) => ({
@@ -81,38 +83,36 @@ export default function SearchModal({ isOpen, onClose, initialQuery = '' }: Sear
       title: `Barangay ${b.name}`,
       subtitle: `District ${b.district} (${b.classification}) · Capt. ${b.captain}`,
       category: 'Barangay',
-      path: `/government?tab=barangays&q=${encodeURIComponent(b.name)}`,
+      path: `/government/barangays/${slugify(b.name)}`,
     }));
     const issuances: SearchResult[] = ISSUANCES.map((i) => ({
       id: `iss-${i.id}`,
       title: i.title,
       subtitle: `${i.kind} · ${i.date} · ${i.category}`,
       category: 'Issuance',
-      path: `/ordinances?q=${encodeURIComponent(i.title)}`,
+      path: `/openlgu/${i.id}`,
     }));
     const procurement: SearchResult[] = PROCUREMENT_ITEMS.map((p) => ({
       id: `proc-${p.id}`,
       title: p.title,
       subtitle: `${p.type} · ${p.date} · ${p.officeOrScope}`,
       category: 'Procurement',
-      path: `/budget?q=${encodeURIComponent(p.title)}`,
+      path: `/transparency/procurement`,
     }));
 
     return [...services, ...officials, ...issuances, ...procurement, ...barangays];
   }, []);
 
+  const fuse = useMemo(
+    () => new Fuse(allItems, { keys: ['title', 'subtitle', 'category'], threshold: 0.35 }),
+    [allItems],
+  );
+
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = query.trim();
     if (!q) return allItems.slice(0, 8);
-    return allItems
-      .filter(
-        (item) =>
-          item.title.toLowerCase().includes(q) ||
-          item.subtitle.toLowerCase().includes(q) ||
-          item.category.toLowerCase().includes(q)
-      )
-      .slice(0, 18);
-  }, [allItems, query]);
+    return fuse.search(q).map((result) => result.item).slice(0, 18);
+  }, [allItems, fuse, query]);
 
   if (!isOpen) return null;
 

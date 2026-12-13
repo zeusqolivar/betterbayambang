@@ -1,0 +1,48 @@
+[
+  {
+    "service": "AICS Crisis Assistance (Medical, Burial, Shelter & Transport)",
+    "slug": "aics-medical-social",
+    "type": "transaction",
+    "description": "Financial, medical, surgical, burial, and emergency crisis assistance for indigent Bayambangueño residents, senior citizens, solo parents, and PWDs.",
+    "url": null,
+    "onlineLabel": null,
+    "officeSlug": [
+      "mayor-s-action-center"
+    ],
+    "office": "Mayor's Action Center (MAC) & MSWDO",
+    "officeHead": "Josie Niverba / Kimberly Basco-Barcello",
+    "contact": "(075) 633-1007 · bascol@bayambang.gov.ph",
+    "category": {
+      "name": "Social Services & Assistance",
+      "slug": "social-services-assistance"
+    },
+    "steps": [
+      "Submit requirements to the Mayor's Action Center or MSWDO intake desk.",
+      "Undergo brief social case interview with MSWDO personnel.",
+      "Wait for approval and disbursement schedule."
+    ],
+    "requirements": [
+      "Barangay Certificate of Indigency",
+      "Valid ID of claimant and beneficiary",
+      "Medical Abstract / Hospital Bill / Prescriptions (for medical aid)",
+      "Death Certificate & Funeral Contract (for burial aid)"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "Same-day intake & social worker assessment",
+      "fee": "Free public service (no fees)",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "4"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

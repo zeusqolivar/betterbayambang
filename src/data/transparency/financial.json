@@ -1,0 +1,106 @@
+{
+  "annualBudgets": [
+    {
+      "fiscalYear": 2026,
+      "totalAmount": 711381782.69,
+      "generalFund": 637691050.92,
+      "specialEconomicEnterprise": 73690731.77,
+      "legalBasis": "Approved by Sangguniang Bayan & declared operative by Sangguniang Panlalawigan of Pangasinan (Feb 23, 2026)",
+      "status": "Operative (FY 2026)",
+      "sourceUrl": "https://bayambang.gov.ph/"
+    },
+    {
+      "fiscalYear": 2025,
+      "totalAmount": 651584937.22,
+      "legalBasis": "Sangguniang Panlalawigan Resolution No. 43-2025 (General Fund + Special Economic Enterprise)",
+      "status": "Enacted (FY 2025)",
+      "sourceUrl": "https://bayambang.gov.ph/"
+    }
+  ],
+  "somaAllocations": [
+    {
+      "program": "Bayambang Polytechnic College (BPC) New Campus & Site Acquisition",
+      "sector": "Education",
+      "amountLabel": "₱308,000,000",
+      "amountValue": 308000000,
+      "fundingSource": "Development Bank of the Philippines (DBP) Loan Agreement (Ratified by Ordinance)",
+      "details": "Design-and-build construction of expanded BPC campus supporting 1,085+ tuition-free scholars from low-income Bayambangueño families."
+    },
+    {
+      "program": "San Gabriel II–Pantol Farm-to-Market Road (Phase 2 & Road Concreting)",
+      "sector": "Agriculture",
+      "amountLabel": "₱319,180,000",
+      "amountValue": 319180000,
+      "fundingSource": "80% World Bank Grant (₱126.478M) · 10% DA-PRDP · 10% LGU Counterpart",
+      "details": "Flagship agricultural connectivity corridor serving southern farming barangays without municipal debt."
+    },
+    {
+      "program": "442-Meter Wawa Bridge Construction",
+      "sector": "Infrastructure",
+      "amountLabel": "₱300,000,000",
+      "amountValue": 300000000,
+      "fundingSource": "Department of Public Works and Highways (DPWH) National Grant",
+      "details": "Major river crossing connecting western barangays at zero direct municipal expenditure."
+    },
+    {
+      "program": "Onion Cold Storage Facilities (Nalsian Norte & Amancosiling Sur)",
+      "sector": "Agriculture",
+      "amountLabel": "₱40,000,000",
+      "amountValue": 40000000,
+      "fundingSource": "Department of Agriculture (DA)",
+      "details": "Post-harvest preservation infrastructure for Bayambang onion and high-value crop farmers."
+    },
+    {
+      "program": "Hybrid & Inbred Palay Seeds Distribution (7,483 Bags)",
+      "sector": "Agriculture",
+      "amountLabel": "₱36,738,000",
+      "amountValue": 36738000,
+      "fundingSource": "DA / LGU Agricultural Modernization Convergence",
+      "details": "Direct input support benefiting 6,400 local rice farmers across Bayambang."
+    },
+    {
+      "program": "Employment Assistance (TUPAD, GIP, SPES & SLP)",
+      "sector": "Social Protection",
+      "amountLabel": "₱26,300,000+",
+      "amountValue": 26300000,
+      "fundingSource": "DOLE / DSWD / LGU Counterpart Programs",
+      "details": "Emergency employment, youth internship, and sustainable livelihood grants for Bayambangueño families."
+    },
+    {
+      "program": "Peace & Order Operations (MPS & BPATs)",
+      "sector": "Safety & DRRM",
+      "amountLabel": "₱19,870,000",
+      "amountValue": 19870000,
+      "fundingSource": "FY 2025 Municipal General Fund (up from ₱14.98M in 2024)",
+      "details": "Supports Municipal Police Station operations, BPATs, and community-oriented policing."
+    },
+    {
+      "program": "Special Education Fund (SEF) & School Modernization",
+      "sector": "Education",
+      "amountLabel": "₱8,400,000",
+      "amountValue": 8400000,
+      "fundingSource": "SEF + Mayor Personal Salary Donation (₱7,308,000)",
+      "details": "57 Smart TVs, photocopiers, Brigada Eskwela supplies across 57 public schools, plus ₱2.3M/yr free school supplies for 51,000+ pupils."
+    },
+    {
+      "program": "Free Medical Services & Surgical Assistance (KSB + RHUs + MAC)",
+      "sector": "Health",
+      "amountLabel": "₱10,492,590",
+      "amountValue": 10492590,
+      "fundingSource": "Municipal Health & MSWDO/MAC Programs",
+      "details": "₱7.028M in free consultations, immunizations & missions across 6 RHUs + ₱3.464M direct surgical/medical aid for 340 patients."
+    },
+    {
+      "program": "AICS Crisis Assistance (Medical, Burial, Shelter & Transport)",
+      "sector": "Social Protection",
+      "amountLabel": "₱4,183,000",
+      "amountValue": 4183000,
+      "fundingSource": "Mayor's Action Center & MSWDO (Jul 2024 – Jun 2025)",
+      "details": "Direct social protection assistance delivered to 3,080 Bayambangueño beneficiaries."
+    }
+  ],
+  "notes": [
+    "Figures are the amounts already stored in src/data/budget.ts.",
+    "A full DBM SAAOB series is not in the current records."
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "services": [
+    {
+      "service_number": "1.1",
+      "service_name": "Business Permit Application & Renewal (iBPLS)",
+      "plain_language_name": "Apply for or renew a business permit",
+      "slug": "business-permit-ibpls",
+      "office_division": "Business Permit and Licensing Office (BPLO)",
+      "classification": "Complex",
+      "type_of_transaction": "G2B",
+      "who_may_avail": "Apply for a new Mayor’s Business Permit or renew an existing permit online via the DICT Integrated Business Permits and Licensing System (iBPLS), with GCash payment integration.",
+      "requirements": [
+        {
+          "requirement": "DTI Business Name / SEC / CDA Registration",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        },
+        {
+          "requirement": "Barangay Business Clearance from host barangay",
+          "where_to_secure": "host barangay"
+        },
+        {
+          "requirement": "Contract of Lease or Proof of Property Ownership",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        },
+        {
+          "requirement": "Fire Safety Inspection Certificate (BFP) & Sanitary Permit (RHU)",
+          "where_to_secure": "BFP"
+        },
+        {
+          "requirement": "Prior year Gross Sales / Income Declaration (for renewals)",
+          "where_to_secure": "for renewals"
+        }
+      ],
+      "website": "https://bpbc.ibpls.com/bayambangpangasinan/login",
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Register or log in to the Bayambang iBPLS Online Portal.",
+          "url": "https://bpbc.ibpls.com/bayambangpangasinan/login"
+        },
+        {
+          "step": 2,
+          "action": "Submit application details and upload scanned supporting clearances."
+        },
+        {
+          "step": 3,
+          "action": "Wait for BPLO online assessment and Tax Order of Payment."
+        },
+        {
+          "step": 4,
+          "action": "Pay fees via Municipal Treasury Office or integrated GCash channel."
+        },
+        {
+          "step": 5,
+          "action": "Download or claim printed Mayor’s Permit at Municipal Hall.",
+          "processing_time": "1–2 working days (online via iBPLS)"
+        }
+      ],
+      "fees": {
+        "amount": "Per Local Revenue Code; GCash e-payment supported",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "1–2 working days (online via iBPLS)"
+    },
+    {
+      "service_number": "2.1",
+      "service_name": "Official Document Tracking & Records Request (ModernDMS)",
+      "plain_language_name": "Track an official municipal document",
+      "slug": "document-management-system",
+      "office_division": "Information & Communications Technology Office (ICTO)",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "Track incoming and outgoing municipal communications, requests, permits, and endorsement letters routed across LGU Bayambang departments.",
+      "requirements": [
+        {
+          "requirement": "Document Tracking / Reference Number",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        },
+        {
+          "requirement": "Valid ID (when claiming physical released documents)",
+          "where_to_secure": "when claiming physical released documents"
+        }
+      ],
+      "website": "https://moderndms.bayambang.gov.ph",
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Open the Bayambang ModernDMS portal.",
+          "url": "https://moderndms.bayambang.gov.ph"
+        },
+        {
+          "step": 2,
+          "action": "Sign in or enter your assigned document tracking code."
+        },
+        {
+          "step": 3,
+          "action": "Monitor real-time routing status across offices.",
+          "processing_time": "Real-time online tracking"
+        }
+      ],
+      "fees": {
+        "amount": "Free online tracking",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "Real-time online tracking"
+    },
+    {
+      "service_number": "2.2",
+      "service_name": "Birth, Marriage & Death Certificates / Marriage License",
+      "plain_language_name": "Request a civil registry certificate",
+      "slug": "civil-registry-lcro",
+      "office_division": "Local Civil Registry Office (LCRO)",
+      "classification": "Complex",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "Registration of vital events, issuance of local certified true copies, delayed registration, correction of clerical errors (R.A. 9048 / 10172), and marriage license processing.",
+      "requirements": [
+        {
+          "requirement": "Valid government-issued ID of requester or authorization letter",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        },
+        {
+          "requirement": "Certificate of Live Birth / Marriage / Death details (full name, date, parents)",
+          "where_to_secure": "full name, date, parents"
+        },
+        {
+          "requirement": "Pre-Marriage Counseling Certificate & CENOMAR (for marriage license)",
+          "where_to_secure": "for marriage license"
+        }
+      ],
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Proceed to LCRO Window at Municipal Hall with complete details."
+        },
+        {
+          "step": 2,
+          "action": "Fill out request or registration verification slip."
+        },
+        {
+          "step": 3,
+          "action": "Pay assessed certification fee at the Municipal Treasury Office."
+        },
+        {
+          "step": 4,
+          "action": "Claim certified copy or registration receipt at LCRO.",
+          "processing_time": "15–30 minutes (certified true copy); 10-day posting for marriage license"
+        }
+      ],
+      "fees": {
+        "amount": "Standard municipal certification fees apply",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "15–30 minutes (certified true copy); 10-day posting for marriage license"
+    },
+    {
+      "service_number": "3.1",
+      "service_name": "Real Property Tax (Amilyar), Community Tax (Cedula) & GCash e-Payments",
+      "plain_language_name": "Pay real property tax or get a cedula",
+      "slug": "real-property-treasury",
+      "office_division": "Municipal Treasury Office (MTO)",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "Assessment and collection of Real Property Tax (RPT), Community Tax Certificate (Cedula), public market stall rentals, and traffic violation tickets.",
+      "requirements": [
+        {
+          "requirement": "Tax Declaration Number or latest Official Receipt (for RPT)",
+          "where_to_secure": "for RPT"
+        },
+        {
+          "requirement": "Valid ID and gross income declaration (for Cedula)",
+          "where_to_secure": "for Cedula"
+        }
+      ],
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Request assessment at MTO or Municipal Assessor’s window."
+        },
+        {
+          "step": 2,
+          "action": "Settle payment at Treasury cashier or via LGU GCash payment channel."
+        },
+        {
+          "step": 3,
+          "action": "Receive official municipal receipt (OR).",
+          "processing_time": "15–20 minutes"
+        }
+      ],
+      "fees": {
+        "amount": "As assessed; first Pangasinan LGU with GCash integration for permits, market stalls & violation tickets",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "15–20 minutes"
+    },
+    {
+      "service_number": "4.1",
+      "service_name": "AICS Crisis Assistance (Medical, Burial, Shelter & Transport)",
+      "plain_language_name": "Apply for crisis assistance",
+      "slug": "aics-medical-social",
+      "office_division": "Mayor's Action Center (MAC) & MSWDO",
+      "classification": "Complex",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "Financial, medical, surgical, burial, and emergency crisis assistance for indigent Bayambangueño residents, senior citizens, solo parents, and PWDs.",
+      "requirements": [
+        {
+          "requirement": "Barangay Certificate of Indigency",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        },
+        {
+          "requirement": "Valid ID of claimant and beneficiary",
+          "where_to_secure": "Requesting party"
+        },
+        {
+          "requirement": "Medical Abstract / Hospital Bill / Prescriptions (for medical aid)",
+          "where_to_secure": "for medical aid"
+        },
+        {
+          "requirement": "Death Certificate & Funeral Contract (for burial aid)",
+          "where_to_secure": "for burial aid"
+        }
+      ],
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Submit requirements to the Mayor's Action Center or MSWDO intake desk."
+        },
+        {
+          "step": 2,
+          "action": "Undergo brief social case interview with MSWDO personnel."
+        },
+        {
+          "step": 3,
+          "action": "Wait for approval and disbursement schedule.",
+          "processing_time": "Same-day intake & social worker assessment"
+        }
+      ],
+      "fees": {
+        "amount": "Free public service (no fees)",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "Same-day intake & social worker assessment"
+    },
+    {
+      "service_number": "5.1",
+      "service_name": "Primary Healthcare, Maternal Care, Immunization & Dental Services",
+      "plain_language_name": "Get care at a rural health unit",
+      "slug": "rhu-health-services",
+      "office_division": "Rural Health Units I, II (Wawa) & III (Carungay)",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "PhilHealth-accredited primary care consultations, prenatal/maternal care, child immunization, nutrition monitoring, dental care, and barangay outreach via Komprehensibong Serbisyo sa Bayan (KSB).",
+      "requirements": [
+        {
+          "requirement": "PhilHealth Member Data Record (MDR), if applicable",
+          "where_to_secure": "MDR"
+        },
+        {
+          "requirement": "Patient Record Card / Mother-and-Child Booklet",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        }
+      ],
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Visit nearest Rural Health Unit (RHU I Poblacion, RHU II Wawa, or RHU III Carungay) or scheduled KSB caravan in your barangay."
+        },
+        {
+          "step": 2,
+          "action": "Register at triage and consult with municipal physician/midwife."
+        },
+        {
+          "step": 3,
+          "action": "Avail free prescribed medicines when in stock.",
+          "processing_time": "Walk-in / Scheduled Clinic Hours"
+        }
+      ],
+      "fees": {
+        "amount": "Free consultations, immunizations & PhilHealth-accredited services",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "Walk-in / Scheduled Clinic Hours"
+    },
+    {
+      "service_number": "6.1",
+      "service_name": "Job Placement (PESO), TUPAD/SPES & Bayambang Polytechnic College",
+      "plain_language_name": "Ask about jobs or tuition-free college",
+      "slug": "peso-employment-bpc",
+      "office_division": "Municipal Employment Services Office (MESO/PESO) & BPC",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "Local and overseas job matching, DOLE TUPAD/GIP/SPES facilitation, livelihood referrals, and tuition-free degree programs (including BS Agribusiness) at Bayambang Polytechnic College.",
+      "requirements": [
+        {
+          "requirement": "Updated Resume / Bio-data and Valid ID",
+          "where_to_secure": "Requesting party"
+        },
+        {
+          "requirement": "School credentials & proof of family income (for BPC / SPES)",
+          "where_to_secure": "for BPC / SPES"
+        }
+      ],
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Register at MESO/PESO office or attend Municipal Job Fairs."
+        },
+        {
+          "step": 2,
+          "action": "For BPC scholarships, inquire at Bayambang Polytechnic College admissions desk.",
+          "processing_time": "Walk-in & periodic recruitment schedules"
+        }
+      ],
+      "fees": {
+        "amount": "Free placement services; tuition-free BPC scholarship slots for qualified indigent students",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "Walk-in & periodic recruitment schedules"
+    },
+    {
+      "service_number": "7.1",
+      "service_name": "Disaster Preparedness, Rescue Dispatch & Flood Advisories",
+      "plain_language_name": "Call rescue or check a disaster advisory",
+      "slug": "mdrrmo-safety-response",
+      "office_division": "Municipal Disaster Risk Reduction & Management Office (MDRRMO)",
+      "classification": "Simple",
+      "type_of_transaction": "G2C",
+      "who_may_avail": "24/7 emergency medical transport, flood monitoring along the Agno River & San Roque Dam releases, rescue operations, and barangay disaster training.",
+      "requirements": [
+        {
+          "requirement": "Direct call with exact barangay, landmark, and nature of emergency",
+          "where_to_secure": "Placeholder — not stated in current Bayambang records"
+        }
+      ],
+      "client_steps": [
+        {
+          "step": 1,
+          "action": "Dial #4357 or (075) 633-1004 immediately during emergencies."
+        },
+        {
+          "step": 2,
+          "action": "Coordinate with your Barangay DRRMC and follow forced evacuation advisories when issued.",
+          "processing_time": "24/7 Emergency Response"
+        }
+      ],
+      "fees": {
+        "amount": "Free emergency public service",
+        "description": "Fee note already published with this service. Itemized peso fees are not in the current records."
+      },
+      "processing_time": "24/7 Emergency Response"
+    }
+  ]
+}

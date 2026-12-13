@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "office-of-the-mayor",
+    "name": "Hon. Mary Clare Judith Phyllis \"Niña\" Jose-Quiambao",
+    "role": "Municipal Mayor (Local Chief Executive)",
+    "office": "Office of the Mayor",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "phone": "(075) 633-1001",
+    "email": "mayorsoffice@bayambang.gov.ph",
+    "website": null,
+    "isElected": true,
+    "term": "2025–2028",
+    "bio": "Leads the executive branch of LGU Bayambang under the Bayambang Poverty Reduction Action Plan (2018–2028) and Total Quality Service framework."
+  },
+  {
+    "slug": "office-of-the-vice-mayor-sangguniang-bayan",
+    "name": "Hon. Ian Camille C. Sabangan, DPA",
+    "role": "Municipal Vice Mayor & Presiding Officer",
+    "office": "Office of the Vice Mayor / Sangguniang Bayan",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "phone": "(075) 633-1014",
+    "email": null,
+    "website": null,
+    "isElected": true,
+    "term": "2025–2028",
+    "bio": "Presides over the Sangguniang Bayan legislative sessions and oversees local ordinance and budget deliberations."
+  },
+  {
+    "slug": "office-of-the-administrator",
+    "name": "Atty. Rodelynn Rajini Sagarino-Vidad",
+    "role": "Municipal Administrator",
+    "office": "Office of the Administrator",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "phone": "(075) 633-1001",
+    "email": "adminsofficestaff@bayambang.gov.ph",
+    "website": null,
+    "isElected": false,
+    "term": "Appointed",
+    "bio": "Coordinates day-to-day municipal operations, administrative departments, and ISO 9001:2015 service compliance."
+  }
+]

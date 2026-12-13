@@ -1,0 +1,46 @@
+[
+  {
+    "service": "Real Property Tax (Amilyar), Community Tax (Cedula) & GCash e-Payments",
+    "slug": "real-property-treasury",
+    "type": "transaction",
+    "description": "Assessment and collection of Real Property Tax (RPT), Community Tax Certificate (Cedula), public market stall rentals, and traffic violation tickets.",
+    "url": null,
+    "onlineLabel": null,
+    "officeSlug": [
+      "municipal-treasury-office"
+    ],
+    "office": "Municipal Treasury Office (MTO)",
+    "officeHead": "Charmaine Campos-Bulalakaw",
+    "contact": "(075) 633-1012",
+    "category": {
+      "name": "Taxation & Payments",
+      "slug": "taxation-payments"
+    },
+    "steps": [
+      "Request assessment at MTO or Municipal Assessor’s window.",
+      "Settle payment at Treasury cashier or via LGU GCash payment channel.",
+      "Receive official municipal receipt (OR)."
+    ],
+    "requirements": [
+      "Tax Declaration Number or latest Official Receipt (for RPT)",
+      "Valid ID and gross income declaration (for Cedula)"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "15–20 minutes",
+      "fee": "As assessed; first Pangasinan LGU with GCash integration for permits, market stalls & violation tickets",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "2"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

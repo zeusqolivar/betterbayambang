@@ -95,14 +95,14 @@ export default function HomePage() {
                   Business Permits &amp; Services
                 </Link>
                 <Link
-                  to="/budget"
+                  to="/transparency/financial"
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/12 hover:bg-white/20 text-white border border-white/15 transition-colors"
                 >
                   <Landmark className="w-4 h-4 text-emerald-300" />
                   FY 2026 Budget (₱711.38M)
                 </Link>
                 <Link
-                  to="/government?tab=barangays"
+                  to="/government/barangays"
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/12 hover:bg-white/20 text-white border border-white/15 transition-colors"
                 >
                   <MapPin className="w-4 h-4 text-blue-200" />
@@ -294,7 +294,7 @@ export default function HomePage() {
                 </div>
               </div>
               <Link
-                to="/budget"
+                to="/transparency/financial"
                 className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-ed-navy hover:underline"
               >
                 Explore budget &amp; {PROCUREMENT_ITEMS.length} procurement notices
@@ -328,7 +328,7 @@ export default function HomePage() {
                 </div>
               </div>
               <Link
-                to="/ordinances"
+                to="/openlgu"
                 className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-ed-navy hover:underline"
               >
                 Browse all {ISSUANCES.length} tracked issuances
@@ -370,7 +370,7 @@ export default function HomePage() {
                 </dl>
               </div>
               <Link
-                to="/projects"
+                to="/transparency/infrastructure"
                 className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-ed-navy hover:underline"
               >
                 View major projects &amp; heritage
@@ -462,7 +462,7 @@ export default function HomePage() {
                   30 Dept. Heads
                 </Link>
                 <Link
-                  to="/government?tab=barangays"
+                  to="/government/barangays"
                   className="p-3 rounded-xl bg-ed-paper-2 hover:bg-ed-paper-3 border border-ed-rule text-xs font-semibold text-ed-ink inline-flex items-center gap-2 transition-colors"
                 >
                   <Users className="w-4 h-4 text-ed-navy" />

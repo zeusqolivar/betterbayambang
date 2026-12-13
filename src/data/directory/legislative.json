@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "sangguniang-bayan",
+    "branch": "Legislative",
+    "chamber": "Sangguniang Bayan",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": "(075) 633-1014",
+    "website": "https://bayambang.gov.ph",
+    "officials": [
+      {
+        "role": "Municipal Vice Mayor & Presiding Officer",
+        "name": "Hon. Ian Camille C. Sabangan, DPA",
+        "contact": "(075) 633-1014",
+        "website": null,
+        "term": "2025–2028"
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Jose \"Joseboy\" S. Ramos",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Laws, Rules, Ordinances and Privileges",
+          "Committee on Finance, Budget, and Appropriations",
+          "Committee on Franchising and Games and Amusement",
+          "Committee on Civil Services and Personnel"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Gerardo Flores",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Land Use, Zoning, and Land Utilization"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Zerex Terrado",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Infrastructure, Public Services and Utilities",
+          "Committee on Transportation and Communication"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Levinson Nessus M. Uy",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Commerce, Market Trade and Industry",
+          "Committee on Ways and Means"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Jocelyn Espejo",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Women, Children, Elderly, Family Relations, Indigents, Persons with Disability and Social Services",
+          "Committee on Labor, Employment and OFW Concerns"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Raymund \"Kuya\" Camacho",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Disaster Risk Reduction and Management and Climate Change"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Rhyan De Vera",
+        "category": "Elected Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Health, Sanitation, and Nutrition",
+          "Committee on Environment and Natural Resources"
+        ]
+      },
+      {
+        "role": "Sangguniang Bayan Member",
+        "name": "Hon. Mylvin Junio",
+        "category": "Elected Councilor",
+        "term": "2026–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Education",
+          "Committee on Tourism, Culture and Arts"
+        ]
+      },
+      {
+        "role": "ABC President and Provincial Board Member",
+        "name": "Hon. Raul R. Sabangan",
+        "category": "Ex-Officio Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Liga ng mga Barangay Representative"
+        ]
+      },
+      {
+        "role": "Liga ng mga Barangay Vice President",
+        "name": "Hon. Rodelito F. Bautista",
+        "category": "Ex-Officio Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on Barangay Affairs"
+        ]
+      },
+      {
+        "role": "SK Federation President",
+        "name": "Hon. Jonn Roy Jalac",
+        "category": "Ex-Officio Councilor",
+        "term": "2025–2028",
+        "contact": null,
+        "website": null,
+        "committees": [
+          "Committee on People's Participation",
+          "Committee on Livelihood and Cooperatives",
+          "Committee on Youth and Sports Development"
+        ]
+      }
+    ],
+    "permanent_committees": [
+      {
+        "committee": "Committee on Laws, Rules, Ordinances and Privileges",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jose \"Joseboy\" S. Ramos",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Finance, Budget, and Appropriations",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jose \"Joseboy\" S. Ramos",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Franchising and Games and Amusement",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jose \"Joseboy\" S. Ramos",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Civil Services and Personnel",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jose \"Joseboy\" S. Ramos",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Land Use, Zoning, and Land Utilization",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Gerardo Flores",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Infrastructure, Public Services and Utilities",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Zerex Terrado",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Transportation and Communication",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Zerex Terrado",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Commerce, Market Trade and Industry",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Levinson Nessus M. Uy",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Ways and Means",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Levinson Nessus M. Uy",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Women, Children, Elderly, Family Relations, Indigents, Persons with Disability and Social Services",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jocelyn Espejo",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Labor, Employment and OFW Concerns",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jocelyn Espejo",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Disaster Risk Reduction and Management and Climate Change",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Raymund \"Kuya\" Camacho",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Health, Sanitation, and Nutrition",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Rhyan De Vera",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Environment and Natural Resources",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Rhyan De Vera",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Education",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Mylvin Junio",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Tourism, Culture and Arts",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Mylvin Junio",
+            "role": "Sangguniang Bayan Member"
+          }
+        ]
+      },
+      {
+        "committee": "Liga ng mga Barangay Representative",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Raul R. Sabangan",
+            "role": "ABC President and Provincial Board Member"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Barangay Affairs",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Rodelito F. Bautista",
+            "role": "Liga ng mga Barangay Vice President"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on People's Participation",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jonn Roy Jalac",
+            "role": "SK Federation President"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Livelihood and Cooperatives",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jonn Roy Jalac",
+            "role": "SK Federation President"
+          }
+        ]
+      },
+      {
+        "committee": "Committee on Youth and Sports Development",
+        "chairperson": "Placeholder — current records assign this committee to the member below and do not name a separate chairperson.",
+        "members": [
+          {
+            "name": "Hon. Jonn Roy Jalac",
+            "role": "SK Federation President"
+          }
+        ]
+      }
+    ]
+  }
+]

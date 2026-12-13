@@ -1,0 +1,46 @@
+[
+  {
+    "service": "Primary Healthcare, Maternal Care, Immunization & Dental Services",
+    "slug": "rhu-health-services",
+    "type": "transaction",
+    "description": "PhilHealth-accredited primary care consultations, prenatal/maternal care, child immunization, nutrition monitoring, dental care, and barangay outreach via Komprehensibong Serbisyo sa Bayan (KSB).",
+    "url": null,
+    "onlineLabel": null,
+    "officeSlug": [
+      "rural-health-units-i-ii-wawa-and-iii-carungay"
+    ],
+    "office": "Rural Health Units I, II (Wawa) & III (Carungay)",
+    "officeHead": "Dr. Paz Vallo / Dr. Adrienne Estrada / Dr. Roland Agbuya",
+    "contact": "RHU II (Wawa): (075) 634-6763 · vallop@bayambang.gov.ph",
+    "category": {
+      "name": "Health & Wellness",
+      "slug": "health-wellness"
+    },
+    "steps": [
+      "Visit nearest Rural Health Unit (RHU I Poblacion, RHU II Wawa, or RHU III Carungay) or scheduled KSB caravan in your barangay.",
+      "Register at triage and consult with municipal physician/midwife.",
+      "Avail free prescribed medicines when in stock."
+    ],
+    "requirements": [
+      "PhilHealth Member Data Record (MDR), if applicable",
+      "Patient Record Card / Mother-and-Child Booklet"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "Walk-in / Scheduled Clinic Hours",
+      "fee": "Free consultations, immunizations & PhilHealth-accredited services",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "2"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1465 @@
+[
+  {
+    "slug": "ambayat-1st",
+    "barangay_name": "Ambayat 1st",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Ambayat 1st, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Genaro M. Lamo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Renz P. Lucero"
+      }
+    ]
+  },
+  {
+    "slug": "ambayat-2nd",
+    "barangay_name": "Ambayat 2nd",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Ambayat 2nd, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Maximiano H. Basilio Jr."
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Rodelyn Mae D. Bibanco"
+      }
+    ]
+  },
+  {
+    "slug": "managos",
+    "barangay_name": "Managos",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Managos, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Onofre P. Manuel"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Mara Judife P. Lopezmarit"
+      }
+    ]
+  },
+  {
+    "slug": "pugo",
+    "barangay_name": "Pugo",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Pugo, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Leo M. Junio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jonalyn D. Odon"
+      }
+    ]
+  },
+  {
+    "slug": "san-vicente",
+    "barangay_name": "San Vicente",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. San Vicente, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Crisostomo M. Bato"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Trenz Jaye A. Trinidad"
+      }
+    ]
+  },
+  {
+    "slug": "tampog",
+    "barangay_name": "Tampog",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Tampog, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Roldandino F. Agabao"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Randy C. Idos"
+      }
+    ]
+  },
+  {
+    "slug": "warding",
+    "barangay_name": "Warding",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Warding, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Fernando E. Dela Cruz"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Aljon A. Aglosolos"
+      }
+    ]
+  },
+  {
+    "slug": "wawa",
+    "barangay_name": "Wawa",
+    "district": 1,
+    "classification": "Rural",
+    "address": "Brgy. Wawa, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Pepito D. Mejia"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "John Patrick A. Odon"
+      }
+    ]
+  },
+  {
+    "slug": "bongato-east",
+    "barangay_name": "Bongato East",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Bongato East, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Rolando G. Manlongat"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Kate Diane R. Alvarez"
+      }
+    ]
+  },
+  {
+    "slug": "bongato-west",
+    "barangay_name": "Bongato West",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Bongato West, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Alfonso S. Bernardo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Arjay Alvarez"
+      }
+    ]
+  },
+  {
+    "slug": "iton",
+    "barangay_name": "Iton",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Iton, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Roderick T. Casingal"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Joseph E. Junio"
+      }
+    ]
+  },
+  {
+    "slug": "manambong-sur",
+    "barangay_name": "Manambong Sur",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Manambong Sur, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Alain N. Lacerna"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "RV Lanorio"
+      }
+    ]
+  },
+  {
+    "slug": "manambong-norte",
+    "barangay_name": "Manambong Norte",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Manambong Norte, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Freddie R. Junio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Alyssa J. De Vera"
+      }
+    ]
+  },
+  {
+    "slug": "manambong-parte",
+    "barangay_name": "Manambong Parte",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Manambong Parte, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Romeo F. Macaraeg"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Daisy Joy M. Dulay"
+      }
+    ]
+  },
+  {
+    "slug": "pantol",
+    "barangay_name": "Pantol",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Pantol, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Jose G. Perez"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Mercy Angel O. Lobiano"
+      }
+    ]
+  },
+  {
+    "slug": "paragos",
+    "barangay_name": "Paragos",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. Paragos, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Manuel R. Ragos"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Juan Carlos M. Gabriel"
+      }
+    ]
+  },
+  {
+    "slug": "san-gabriel-2nd",
+    "barangay_name": "San Gabriel 2nd",
+    "district": 2,
+    "classification": "Rural",
+    "address": "Brgy. San Gabriel 2nd, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Gildo A. Madronio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Albert Moises G. Daligdig"
+      }
+    ]
+  },
+  {
+    "slug": "amancosiling-norte",
+    "barangay_name": "Amancosiling Norte",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Amancosiling Norte, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Almario D. Ventura"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Liezl S. Lavariaz"
+      }
+    ]
+  },
+  {
+    "slug": "amancosiling-sur",
+    "barangay_name": "Amancosiling Sur",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Amancosiling Sur, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Alexander J. Favi"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Mc Kimson A. Pinto"
+      }
+    ]
+  },
+  {
+    "slug": "bical-norte",
+    "barangay_name": "Bical Norte",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Bical Norte, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Jessie S. Abalos"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Rosil L. Cayabyab"
+      }
+    ]
+  },
+  {
+    "slug": "bical-sur",
+    "barangay_name": "Bical Sur",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Bical Sur, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Noli G. Matabang"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Reymundo C. Jimenez"
+      }
+    ]
+  },
+  {
+    "slug": "buayaen",
+    "barangay_name": "Buayaen",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Buayaen, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Alexander V. Barrogo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "John Rey A. Dela Cruz"
+      }
+    ]
+  },
+  {
+    "slug": "sancagulis",
+    "barangay_name": "Sancagulis",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Sancagulis, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Marcelo C. Caniezo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Zyrine C. Sabio"
+      }
+    ]
+  },
+  {
+    "slug": "san-gabriel-1st",
+    "barangay_name": "San Gabriel 1st",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. San Gabriel 1st, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Bonifacio G. Laza"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Arvin V. Lorenzana"
+      }
+    ]
+  },
+  {
+    "slug": "telbang",
+    "barangay_name": "Telbang",
+    "district": 3,
+    "classification": "Rural",
+    "address": "Brgy. Telbang, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Carlos Sta. Teresa"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Pearlene Joy S. Surait"
+      }
+    ]
+  },
+  {
+    "slug": "apalen",
+    "barangay_name": "Apalen",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Apalen, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Renante A. Agustin"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Alaiza Mae F. Alonzo"
+      }
+    ]
+  },
+  {
+    "slug": "carungay",
+    "barangay_name": "Carungay",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Carungay, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Virgilio T. Romano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Christian Joy R. Quijalvo"
+      }
+    ]
+  },
+  {
+    "slug": "darawey",
+    "barangay_name": "Darawey",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Darawey, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Fidel F. Pardales"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Aira M. Zacarias"
+      }
+    ]
+  },
+  {
+    "slug": "dusoc",
+    "barangay_name": "Dusoc",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Dusoc, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Ricky P. Penullar"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jenelyn L. Iquin"
+      }
+    ]
+  },
+  {
+    "slug": "hermoza",
+    "barangay_name": "Hermoza",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Hermoza, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Frankie D. Catalan"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Mariane Joshia O. Ercilla"
+      }
+    ]
+  },
+  {
+    "slug": "malioer",
+    "barangay_name": "Malioer",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Malioer, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Oscar A. Padua"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Nelgin M. Balansay"
+      }
+    ]
+  },
+  {
+    "slug": "pangdel",
+    "barangay_name": "Pangdel",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Pangdel, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Onofre P. Romano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jake A. Labrador"
+      }
+    ]
+  },
+  {
+    "slug": "tatarac",
+    "barangay_name": "Tatarac",
+    "district": 4,
+    "classification": "Rural",
+    "address": "Brgy. Tatarac, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Guillermo M. Gabriel"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Cindy R. Grospe"
+      }
+    ]
+  },
+  {
+    "slug": "caturay",
+    "barangay_name": "Caturay",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Caturay, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Virgilio T. Romano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Christian Joy R. Quijalvo"
+      }
+    ]
+  },
+  {
+    "slug": "idong",
+    "barangay_name": "Idong",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Idong, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Romeo A. Andalis"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Sharmaine F. Rega"
+      }
+    ]
+  },
+  {
+    "slug": "inanlorenza",
+    "barangay_name": "Inanlorenza",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Inanlorenza, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Orlando C. Yome"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Edric G. Lacsamana"
+      }
+    ]
+  },
+  {
+    "slug": "inirangan",
+    "barangay_name": "Inirangan",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Inirangan, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Jonathan S. Espejo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Orlan Kyle C. Dela Cruz"
+      }
+    ]
+  },
+  {
+    "slug": "maigpa",
+    "barangay_name": "Maigpa",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Maigpa, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Leodovico M. Soriano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Gerald B. Jimenez"
+      }
+    ]
+  },
+  {
+    "slug": "reynado",
+    "barangay_name": "Reynado",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Reynado, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Joselito S. Sabangan"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jose Mari M. Arcinas"
+      }
+    ]
+  },
+  {
+    "slug": "sanlibo",
+    "barangay_name": "Sanlibo",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Sanlibo, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Ms. Luzviminda V. Tamondong"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Carla M. Macaraeg"
+      }
+    ]
+  },
+  {
+    "slug": "tanolong",
+    "barangay_name": "Tanolong",
+    "district": 5,
+    "classification": "Rural",
+    "address": "Brgy. Tanolong, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Ms. Gloria C. Solomon"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Kenly C. Frias"
+      }
+    ]
+  },
+  {
+    "slug": "balaybuaya",
+    "barangay_name": "Balaybuaya",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Balaybuaya, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Ronelio F. Garcia"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Allan Paul G. Lavarias"
+      }
+    ]
+  },
+  {
+    "slug": "batangcaoa",
+    "barangay_name": "Batangcaoa",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Batangcaoa, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Ricardo S. Doria"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jack M. Lavarias"
+      }
+    ]
+  },
+  {
+    "slug": "beleng",
+    "barangay_name": "Beleng",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Beleng, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Leopoldo J. Ocampo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Denver M. Ocampo"
+      }
+    ]
+  },
+  {
+    "slug": "langiran",
+    "barangay_name": "Langiran",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Langiran, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Gerard S. Carungay"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Rongie S. Panoncio"
+      }
+    ]
+  },
+  {
+    "slug": "macayocayo",
+    "barangay_name": "Macayocayo",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Macayocayo, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Mario G. Cariño"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Maricel B. Rosario"
+      }
+    ]
+  },
+  {
+    "slug": "malimpec",
+    "barangay_name": "Malimpec",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Malimpec, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Richard S. Pulhin"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Evander G. Cayabyab"
+      }
+    ]
+  },
+  {
+    "slug": "tococ-east",
+    "barangay_name": "Tococ East",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Tococ East, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Roy V. Camacho"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Kevin D.C. Alarin"
+      }
+    ]
+  },
+  {
+    "slug": "tococ-west",
+    "barangay_name": "Tococ West",
+    "district": 6,
+    "classification": "Rural",
+    "address": "Brgy. Tococ West, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Elpidio U. Doloque"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Mark V. De Vera"
+      }
+    ]
+  },
+  {
+    "slug": "alinggan",
+    "barangay_name": "Alinggan",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Alinggan, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. John Benedict A. Junio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Liezl I. Mendoza"
+      }
+    ]
+  },
+  {
+    "slug": "amanperez",
+    "barangay_name": "Amanperez",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Amanperez, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Ms. Gina P. Bautista"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Marycar Jane P. Asuncion"
+      }
+    ]
+  },
+  {
+    "slug": "asin",
+    "barangay_name": "Asin",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Asin, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Claro A. Taguiang"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Russel A. Aquino"
+      }
+    ]
+  },
+  {
+    "slug": "banaban",
+    "barangay_name": "Banaban",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Banaban, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Romeo S. Caranto"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Christian C. Bustarde"
+      }
+    ]
+  },
+  {
+    "slug": "bani",
+    "barangay_name": "Bani",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Bani, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Rodelito F. Bautista"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Reynante T. Ramos"
+      }
+    ]
+  },
+  {
+    "slug": "duera",
+    "barangay_name": "Duera",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Duera, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Carlito E. Soriano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Reychel T. Galolo"
+      }
+    ]
+  },
+  {
+    "slug": "ligue",
+    "barangay_name": "Ligue",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Ligue, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Luis S. Castro"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Melody T. Calugay"
+      }
+    ]
+  },
+  {
+    "slug": "sapang",
+    "barangay_name": "Sapang",
+    "district": 7,
+    "classification": "Rural",
+    "address": "Brgy. Sapang, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Vicente C. De Leon"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jempol A. Agas"
+      }
+    ]
+  },
+  {
+    "slug": "ataynan",
+    "barangay_name": "Ataynan",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Ataynan, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Alejandro A. Legaspi"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Wowwie D. Apilado"
+      }
+    ]
+  },
+  {
+    "slug": "bacnono",
+    "barangay_name": "Bacnono",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Bacnono, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Lito F. Lopez"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "John Francis A. Ferrer"
+      }
+    ]
+  },
+  {
+    "slug": "buenlag-1st",
+    "barangay_name": "Buenlag 1st",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Buenlag 1st, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Rufo R. Junio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Alejandre T. Junio"
+      }
+    ]
+  },
+  {
+    "slug": "buenlag-2nd",
+    "barangay_name": "Buenlag 2nd",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Buenlag 2nd, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Eligio L. Calimlim, Jr."
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jovanie A. Santos"
+      }
+    ]
+  },
+  {
+    "slug": "mangayao",
+    "barangay_name": "Mangayao",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Mangayao, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Romeo D. Junio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Govani Cando"
+      }
+    ]
+  },
+  {
+    "slug": "nalsian-norte",
+    "barangay_name": "Nalsian Norte",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Nalsian Norte, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Victorino S. Payomo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Kaye Ann L. Garcia"
+      }
+    ]
+  },
+  {
+    "slug": "nalsian-sur",
+    "barangay_name": "Nalsian Sur",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Nalsian Sur, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. George E. Balbin"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Khing-Ruel R. Lucido"
+      }
+    ]
+  },
+  {
+    "slug": "tambac",
+    "barangay_name": "Tambac",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Tambac, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Bienvinido B. Junio"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Calvin Joshua J. Macaso"
+      }
+    ]
+  },
+  {
+    "slug": "tamaro",
+    "barangay_name": "Tamaro",
+    "district": 8,
+    "classification": "Rural",
+    "address": "Brgy. Tamaro, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Renato S. Soriano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Gabriel Tristan P. Fernandez"
+      }
+    ]
+  },
+  {
+    "slug": "cadre-site",
+    "barangay_name": "Cadre Site",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Cadre Site, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Roberto E. Soriano"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Erica Joy B. Odon"
+      }
+    ]
+  },
+  {
+    "slug": "magsaysay",
+    "barangay_name": "Magsaysay",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Magsaysay, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Ms. George D. Friaz"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Mendel D. Reloza"
+      }
+    ]
+  },
+  {
+    "slug": "m-h-del-pilar",
+    "barangay_name": "M.H. del Pilar",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. M.H. del Pilar, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Salvador B. Estrada"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Aldron L. Rives"
+      }
+    ]
+  },
+  {
+    "slug": "poblacion-sur",
+    "barangay_name": "Poblacion Sur",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Poblacion Sur, Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Manolito G. Salazar"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jomarie P. Palaming"
+      }
+    ]
+  },
+  {
+    "slug": "zone-i-poblacion",
+    "barangay_name": "Zone I (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone I (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Ms. Judith E. Ramos"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Ranijane R. Cayabyab"
+      }
+    ]
+  },
+  {
+    "slug": "zone-ii-poblacion",
+    "barangay_name": "Zone II (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone II (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Ruel L. Layacan"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Jason King A. Malicdem"
+      }
+    ]
+  },
+  {
+    "slug": "zone-iii-poblacion",
+    "barangay_name": "Zone III (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone III (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Danilo J. Yauco"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Butch Meljohn S. Cayabyab"
+      }
+    ]
+  },
+  {
+    "slug": "zone-iv-poblacion",
+    "barangay_name": "Zone IV (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone IV (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Frederick F. Lomibao, Jr."
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Crisanto M. Petonio"
+      }
+    ]
+  },
+  {
+    "slug": "zone-v-poblacion",
+    "barangay_name": "Zone V (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone V (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Roberto S. Castillo"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Gervin Karl M. Flores"
+      }
+    ]
+  },
+  {
+    "slug": "zone-vi-poblacion",
+    "barangay_name": "Zone VI (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone VI (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Manny S. Lopez"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Angel G. Soriano"
+      }
+    ]
+  },
+  {
+    "slug": "zone-vii-poblacion",
+    "barangay_name": "Zone VII (Poblacion)",
+    "district": 9,
+    "classification": "Urban",
+    "address": "Brgy. Zone VII (Poblacion), Bayambang, Pangasinan",
+    "trunkline": [],
+    "website": null,
+    "officials": [
+      {
+        "role": "Punong Barangay",
+        "name": "Mr. Alfredo DG. Datuin"
+      },
+      {
+        "role": "SK Chairperson",
+        "name": "Joy M. Macaranas"
+      }
+    ]
+  }
+]

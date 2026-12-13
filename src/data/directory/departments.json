@@ -1,0 +1,482 @@
+[
+  {
+    "slug": "office-of-the-mayor",
+    "abbr": "MO",
+    "office_name": "Office of the Mayor",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "(075) 633-1001"
+    ],
+    "website": null,
+    "email": "mayorsoffice@bayambang.gov.ph",
+    "department_head": {
+      "name": "Hon. Mary Clare Judith Phyllis Jose-Quiambao",
+      "title": "Local Chief Executive",
+      "contact": "(075) 633-1001",
+      "email": "mayorsoffice@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "office-of-the-administrator",
+    "abbr": "ADMIN",
+    "office_name": "Office of the Administrator",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "(075) 633-1001"
+    ],
+    "website": null,
+    "email": "adminsofficestaff@bayambang.gov.ph",
+    "department_head": {
+      "name": "Atty. Rodelynn Rajini Sagarino-Vidad",
+      "title": "Municipal Administrator",
+      "contact": "(075) 633-1001",
+      "email": "adminsofficestaff@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "legal-office",
+    "abbr": "LEGAL",
+    "office_name": "Legal Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "brillanteb@bayambang.gov.ph",
+    "department_head": {
+      "name": "Atty. Bayani Brillante, Jr.",
+      "title": "Municipal Legal Officer",
+      "contact": null,
+      "email": "brillanteb@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "sangguniang-bayan",
+    "abbr": "SB",
+    "office_name": "Sangguniang Bayan",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "(075) 633-1014"
+    ],
+    "website": null,
+    "email": "camachoj@bayambang.gov.ph",
+    "department_head": {
+      "name": "Joel Camacho",
+      "title": "Sangguniang Bayan Secretary",
+      "contact": "(075) 633-1014",
+      "email": "camachoj@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-accounting-office",
+    "abbr": "ACCTG",
+    "office_name": "Municipal Accounting Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "(075) 633-1030"
+    ],
+    "website": null,
+    "email": "deveraf@bayambang.gov.ph",
+    "department_head": {
+      "name": "Flexner De Vera",
+      "title": "Municipal Accountant",
+      "contact": "(075) 633-1030",
+      "email": "deveraf@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-budget-office",
+    "abbr": "MBO",
+    "office_name": "Municipal Budget Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Marie Christine Terrado",
+      "title": "Municipal Budget Officer",
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "barangay-accounting",
+    "abbr": "BRGY ACCTG",
+    "office_name": "Barangay Accounting",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "aquinoa@bayambang.gov.ph",
+    "department_head": {
+      "name": "Mary Rose Aquino",
+      "title": "Accountant for Barangay Financial Affairs",
+      "contact": null,
+      "email": "aquinoa@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "information-and-communication-technology-office",
+    "abbr": "ICTO",
+    "office_name": "Information and Communication Technology Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "ict@bayambang.gov.ph",
+    "department_head": {
+      "name": "Ricky Bulalakaw",
+      "title": "Head, Information and Communications Technology Office",
+      "contact": null,
+      "email": "ict@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "general-services-office",
+    "abbr": "GSO",
+    "office_name": "General Services Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "deverac@bayambang.gov.ph",
+    "department_head": {
+      "name": "Chinita S. De Vera",
+      "title": "Head, General Services Office",
+      "contact": null,
+      "email": "deverac@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "internal-audit-services",
+    "abbr": "IAS",
+    "office_name": "Internal Audit Services",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "gellidov@bayambang.gov.ph",
+    "department_head": {
+      "name": "Veronica Gellido",
+      "title": "OIC, Internal Audit Service",
+      "contact": null,
+      "email": "gellidov@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-library",
+    "abbr": "LIBRARY",
+    "office_name": "Municipal Library",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Atty. Melinda Rose Fernandez",
+      "title": "Officer in Charge",
+      "contact": null,
+      "email": null
+    }
+  },
+  {
+    "slug": "local-civil-registry-office",
+    "abbr": "LCRO",
+    "office_name": "Local Civil Registry Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1018"
+    ],
+    "website": null,
+    "email": "malicdemi@bayambang.gov.ph",
+    "department_head": {
+      "name": "Ismael Malicdem Jr.",
+      "title": "Head",
+      "contact": "+63 75 633-1018",
+      "email": "malicdemi@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "mayor-s-action-center",
+    "abbr": "MAC",
+    "office_name": "Mayor's Action Center",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1007"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Josie Niverba",
+      "title": "Head",
+      "contact": "+63 75 633-1007",
+      "email": null
+    }
+  },
+  {
+    "slug": "ecological-solid-waste-and-management-office",
+    "abbr": "ESWMO",
+    "office_name": "Ecological Solid Waste and Management Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "toriom@bayambang.gov.ph",
+    "department_head": {
+      "name": "Ma-lene Torio",
+      "title": "Head",
+      "contact": null,
+      "email": "toriom@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "special-economic-enterprise",
+    "abbr": "SEE",
+    "office_name": "Special Economic Enterprise",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "alvarezj@bayambang.gov.ph",
+    "department_head": {
+      "name": "Atty. Justin Alvarez",
+      "title": "Officer in Charge",
+      "contact": null,
+      "email": "alvarezj@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-engineering-office",
+    "abbr": "MEO",
+    "office_name": "Municipal Engineering Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "mangandeb@bayambang.gov.ph",
+    "department_head": {
+      "name": "Bernadette D. Mangande",
+      "title": "Head",
+      "contact": null,
+      "email": "mangandeb@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-disaster-risk-reduction-and-management-office",
+    "abbr": "MDRRMO",
+    "office_name": "Municipal Disaster Risk Reduction and Management Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "(075) 633-1004"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Genevieve N. Uy",
+      "title": "Head",
+      "contact": "(075) 633-1004",
+      "email": null
+    }
+  },
+  {
+    "slug": "municipal-planning-and-development-office",
+    "abbr": "MPDO",
+    "office_name": "Municipal Planning and Development Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1009"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Ryan James Nicholai L. Dizon",
+      "title": "Head",
+      "contact": "+63 75 633-1009",
+      "email": null
+    }
+  },
+  {
+    "slug": "municipal-social-welfare-and-development-office",
+    "abbr": "MSWDO",
+    "office_name": "Municipal Social Welfare and Development Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "bascol@bayambang.gov.ph",
+    "department_head": {
+      "name": "Kimberly Basco-Barcello",
+      "title": "Head",
+      "contact": null,
+      "email": "bascol@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-nutrition-action-office",
+    "abbr": "MNAO",
+    "office_name": "Municipal Nutrition Action Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "buenov@bayambang.gov.ph",
+    "department_head": {
+      "name": "Venus M. Bueno",
+      "title": "Head",
+      "contact": null,
+      "email": "buenov@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "municipal-employment-services-office-peso",
+    "abbr": "MESO",
+    "office_name": "Municipal Employment Services Office (PESO)",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1008"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Gernalyn Santos",
+      "title": "Officer in Charge",
+      "contact": "+63 75 633-1008",
+      "email": null
+    }
+  },
+  {
+    "slug": "bayambang-public-safety-office",
+    "abbr": "BPSO",
+    "office_name": "Bayambang Public Safety Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1003"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Amory Junio",
+      "title": "Head",
+      "contact": "+63 75 633-1003",
+      "email": null
+    }
+  },
+  {
+    "slug": "municipal-tourism-information-and-cultural-affairs-office",
+    "abbr": "MTICAO",
+    "office_name": "Municipal Tourism, Information and Cultural Affairs Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1010"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Resty Odon",
+      "title": "Public Information Officer",
+      "contact": "+63 75 633-1010",
+      "email": null
+    }
+  },
+  {
+    "slug": "rural-health-unit-i",
+    "abbr": "RHU I",
+    "office_name": "Rural Health Unit I",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "vallop@bayambang.gov.ph",
+    "department_head": {
+      "name": "Dr. Paz Vallo",
+      "title": "Head",
+      "contact": null,
+      "email": "vallop@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "rural-health-unit-ii-wawa",
+    "abbr": "RHU II",
+    "office_name": "Rural Health Unit II (Wawa)",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 634-6763"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Dr. Adrienne Estrada",
+      "title": "Head",
+      "contact": "+63 75 634-6763",
+      "email": null
+    }
+  },
+  {
+    "slug": "rural-health-unit-iii-carungay",
+    "abbr": "RHU III",
+    "office_name": "Rural Health Unit III (Carungay)",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "agbuyar@bayambang.gov.ph",
+    "department_head": {
+      "name": "Dr. Roland Agbuya",
+      "title": "Head",
+      "contact": null,
+      "email": "agbuyar@bayambang.gov.ph"
+    }
+  },
+  {
+    "slug": "bayambang-polytechnic-college-mticao",
+    "abbr": "MTICAO & BPC",
+    "office_name": "Bayambang Polytechnic College | MTICAO",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "(075) 633-1010"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Dr. Rafael Limueco Saygo",
+      "title": "President and Head",
+      "contact": "(075) 633-1010",
+      "email": null
+    }
+  },
+  {
+    "slug": "municipal-treasury-office",
+    "abbr": "MTO",
+    "office_name": "Municipal Treasury Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1012"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Charmaine Campos-Bulalakaw",
+      "title": "Acting Head",
+      "contact": "+63 75 633-1012",
+      "email": null
+    }
+  },
+  {
+    "slug": "business-permit-and-licensing-office",
+    "abbr": "BPLO",
+    "office_name": "Business Permit and Licensing Office",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": [
+      "+63 75 633-1011"
+    ],
+    "website": null,
+    "email": null,
+    "department_head": {
+      "name": "Atty. Mary Grace Agas",
+      "title": "Business Permit and Licensing Officer",
+      "contact": "+63 75 633-1011",
+      "email": null
+    }
+  },
+  {
+    "slug": "bids-and-awards-committee",
+    "abbr": "BAC",
+    "office_name": "Bids and Awards Committee",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "trunkline": null,
+    "website": null,
+    "email": "caragans@bayambang.gov.ph",
+    "department_head": {
+      "name": "Stephanie Caragan",
+      "title": "Bids and Awards Committee Secretariat",
+      "contact": null,
+      "email": "caragans@bayambang.gov.ph"
+    }
+  }
+]

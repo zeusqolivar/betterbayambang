@@ -1,0 +1,71 @@
+{
+  "lgu": {
+    "name": "Bayambang",
+    "fullName": "Municipality of Bayambang",
+    "province": "Pangasinan",
+    "region": "Region I",
+    "regionCode": "Ilocos Region",
+    "type": "municipality",
+    "classification": "1st-Class Municipality",
+    "congressionalDistrict": "3rd Congressional District of Pangasinan",
+    "zipCode": "2423",
+    "officialWebsite": "https://bayambang.gov.ph",
+    "provinceWebsite": "https://pangasinan.gov.ph",
+    "address": "Municipal Hall, Roxas St., Zone II, Bayambang, Pangasinan 2423",
+    "email": "info@bayambang.gov.ph",
+    "trunkline": "(075) 633-0000"
+  },
+  "portal": {
+    "name": "BetterBayambang",
+    "domain": "betterbayambang.org",
+    "baseUrl": "https://betterbayambang.org",
+    "domainStatus": "No custom domain configured yet. betterbayambang.org is the recommended future domain already noted in this repository.",
+    "description": "Community-powered portal of the Municipality of Bayambang, Pangasinan.",
+    "brandColor": "#005df5",
+    "footerBrandName": "Better Bayambang",
+    "logoWhitePath": "/favicon.svg",
+    "navbarLogoPath": "/favicon.svg",
+    "defaultOgImagePath": "/favicon.svg",
+    "faviconPath": "/favicon.svg",
+    "faviconSvgPath": "/favicon.svg",
+    "appleTouchIconPath": "/favicon.svg",
+    "githubUrl": "https://github.com/zeusqolivar/betterbayambang",
+    "discordUrl": "",
+    "facebookUrl": "https://www.facebook.com/BalonBayambang",
+    "contactEmail": "info@bayambang.gov.ph"
+  },
+  "location": {
+    "coordinates": {
+      "lat": 15.8088,
+      "lon": 120.454
+    },
+    "coordinateSource": "PhilAtlas municipal center. Not a surveyed lot corner.",
+    "weather": {
+      "defaultCity": "Bayambang"
+    }
+  },
+  "transparency": {
+    "procurement": {
+      "organizationName": "MUNICIPALITY OF BAYAMBANG, PANGASINAN",
+      "organizationNameStatus": "Placeholder filter string built from the official LGU name. Confirm the exact PhilGEPS organization name before using a live procurement index.",
+      "externalDashboard": "https://transparency.bettergov.ph/organizations/"
+    },
+    "infrastructure": {
+      "searchString": "Bayambang",
+      "exactMatchTargets": ["bayambang"]
+    }
+  },
+  "dataPaths": {
+    "departments": "src/data/directory/departments.json",
+    "barangays": "src/data/directory/barangays.json",
+    "executive": "src/data/directory/executive.json",
+    "legislative": "src/data/directory/legislative.json",
+    "services": "src/data/services/categories"
+  },
+  "features": {
+    "openLGU": true,
+    "transparency": true,
+    "tourism": true,
+    "statistics": true
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "metrics": {
+    "title": "Bayambang Poverty Reduction Action Plan (BPRP 2018–2028)",
+    "baseline2015": "24.5%",
+    "latestPsa2021": "19.4%",
+    "reduction": "−5.1 percentage points",
+    "fourPsGraduated2022to2025": "4,821 families",
+    "fourPsGraduatedLatestYear": "2,804 beneficiaries (Highest in Region I)",
+    "ksbTotalBeneficiariesSince2022": "66,564 residents across all 77 barangays"
+  },
+  "projects": [
+    {
+      "title": "Bayambang Polytechnic College (BPC) New Campus",
+      "sector": "Education",
+      "status": "Ongoing",
+      "location": "Bayambang, Pangasinan",
+      "funding": "₱308,000,000 (DBP Loan)",
+      "impact": "Expands tuition-free college access for 1,085+ students from low-income Bayambangueño families, including BS Agribusiness.",
+      "slug": "bayambang-polytechnic-college-bpc-new-campus"
+    },
+    {
+      "title": "San Gabriel II – Pantol Farm-to-Market Road (Phase 2)",
+      "sector": "Agriculture",
+      "status": "Ongoing",
+      "location": "Brgy. San Gabriel 2nd to Brgy. Pantol",
+      "funding": "₱319,180,000 (80% World Bank Grant, 10% DA-PRDP, 10% LGU)",
+      "impact": "Modernizes agricultural transport corridor and cuts post-harvest travel time for southern rice and vegetable farms.",
+      "slug": "san-gabriel-ii-pantol-farm-to-market-road-phase-2"
+    },
+    {
+      "title": "442-Meter Wawa Bridge",
+      "sector": "Infrastructure",
+      "status": "Ongoing",
+      "location": "Brgy. Wawa",
+      "funding": "~₱300,000,000 (DPWH National Grant)",
+      "impact": "Strengthens inter-barangay connectivity across the Agno River basin at zero cost to municipal taxpayers.",
+      "slug": "442-meter-wawa-bridge"
+    },
+    {
+      "title": "BYB Metro (Bayambang Commercial-Residential Township & Blue Sky Theme Park)",
+      "sector": "Tourism & Economy",
+      "status": "Ongoing",
+      "location": "Brgy. Bani (67 hectares)",
+      "funding": "₱2,500,000,000 Township Investment",
+      "impact": "Positions southern Pangasinan as a commercial, tourism, and employment hub alongside St. Vincent Ferrer Prayer Park.",
+      "slug": "byb-metro-bayambang-commercial-residential-township-and-blue-sky-theme-park"
+    },
+    {
+      "title": "Onion Cold Storage Facilities",
+      "sector": "Agriculture",
+      "status": "Ongoing",
+      "location": "Brgy. Nalsian Norte & Brgy. Amancosiling Sur",
+      "funding": "₱40,000,000 (Department of Agriculture)",
+      "impact": "Prevents post-harvest spoilage and stabilizes farm-gate prices for Bayambang onion growers.",
+      "slug": "onion-cold-storage-facilities"
+    },
+    {
+      "title": "10MW Solar Power Plant Partnership",
+      "sector": "Clean Energy & Environment",
+      "status": "Pipeline",
+      "location": "Bayambang, Pangasinan",
+      "funding": "CS First Green AID & CENPELCO Partnership",
+      "impact": "Advances renewable energy capacity and lower carbon footprint for local households and businesses.",
+      "slug": "10mw-solar-power-plant-partnership"
+    },
+    {
+      "title": "New Bayambang Central Terminal & Bagsakan Center",
+      "sector": "Infrastructure",
+      "status": "Completed",
+      "location": "Poblacion Area",
+      "funding": "Municipal Capital Outlay",
+      "impact": "Decongests town center traffic and centralizes agricultural wholesale trading.",
+      "slug": "new-bayambang-central-terminal-and-bagsakan-center"
+    },
+    {
+      "title": "MSWDO & ECCD Building + Public Market & Plaza Modernization",
+      "sector": "Health & Social",
+      "status": "Completed",
+      "location": "Brgy. Magsaysay & Public Market",
+      "funding": "Municipal Infrastructure Fund",
+      "impact": "Improves social welfare intake space, early childhood development facilities, and adds 70 MSME kiosks + parking.",
+      "slug": "mswdo-and-eccd-building-public-market-and-plaza-modernization"
+    },
+    {
+      "title": "Komprehensibong Serbisyo sa Bayan (KSB) Year 9 Caravan",
+      "sector": "Health & Social",
+      "status": "Ongoing",
+      "location": "All 77 Barangays",
+      "funding": "Municipal General Fund & RHU Network",
+      "impact": "Delivered free medical, dental, civil registry, and social services directly to 66,564+ residents since 2022.",
+      "slug": "komprehensibong-serbisyo-sa-bayan-ksb-year-9-caravan"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-11-21",
+      "title": "ISO 9001:2015 Recertification: “ISO Certification Is Our Quiet Revolution”",
+      "excerpt": "Bayambang retains its ISO 9001:2015 Quality Management System certification, affirming standardized frontline public service across municipal departments.",
+      "sourceUrl": "https://bayambang.gov.ph/iso-90012015-recertification-mayor-nina-iso-certification-is-our-quiet-revolution/",
+      "tag": "Governance"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Bayambang Receives Silver Award at 2026 GSIS Seal of Protection",
+      "excerpt": "Recognized through the General Services Office for safeguarding municipal public assets and ensuring transparent asset insurance coverage.",
+      "sourceUrl": "https://bayambang.gov.ph/bayambang-tumanggap-ng-silver-award-sa-2026-gsis-seal-of-protection/",
+      "tag": "Awards"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "KSB Year 9 Brings Free Municipal Services to Manambong Norte, Sur, and Parte",
+      "excerpt": "Komprehensibong Serbisyo sa Bayan continues its 9th year of bringing medical consultations, civil registry, and social welfare desks directly to barangays.",
+      "sourceUrl": "https://bayambang.gov.ph/ksb-year-9-muling-nagbigay-ng-serbisyo-sa-manambong-norte-sur-at-parte/",
+      "tag": "Public Service"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Corn-Onion-Rice Farmers Associations Train on Nursery Operations",
+      "excerpt": "Municipal Agriculture Office conducts technical nursery management orientation to boost resilience and yield for local crop clusters.",
+      "sourceUrl": "https://bayambang.gov.ph/corn-onion-rice-farmers-assoc-sumabak-sa-orientation-sa-pagpapatakbo-ng-nursery/",
+      "tag": "Agriculture"
+    }
+  ],
+  "dpwhLiveFeed": "Placeholder — the template DPWH Meilisearch feed is not connected. Listed projects are the local records already in this repository."
+}

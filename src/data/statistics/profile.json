@@ -1,0 +1,96 @@
+{
+  "population2020": "129,011",
+  "populationNote": "2020 PSA Census (77 Barangays: 11 Urban, 66 Rural)",
+  "landArea": "143.94 km²",
+  "landAreaNote": "Approx. 18,305 hectares along the Agno River basin",
+  "classification": "1st-Class Municipality",
+  "congressionalDistrict": "3rd Congressional District of Pangasinan",
+  "barangayCount": 77,
+  "urbanBarangays": 11,
+  "ruralBarangays": 66,
+  "poverty": {
+    "title": "Bayambang Poverty Reduction Action Plan (BPRP 2018–2028)",
+    "baseline2015": "24.5%",
+    "latestPsa2021": "19.4%",
+    "reduction": "−5.1 percentage points",
+    "fourPsGraduated2022to2025": "4,821 families",
+    "fourPsGraduatedLatestYear": "2,804 beneficiaries (Highest in Region I)",
+    "ksbTotalBeneficiariesSince2022": "66,564 residents across all 77 barangays"
+  },
+  "budgets": [
+    {
+      "fiscalYear": 2026,
+      "totalAmount": 711381782.69,
+      "generalFund": 637691050.92,
+      "specialEconomicEnterprise": 73690731.77,
+      "legalBasis": "Approved by Sangguniang Bayan & declared operative by Sangguniang Panlalawigan of Pangasinan (Feb 23, 2026)",
+      "status": "Operative (FY 2026)",
+      "sourceUrl": "https://bayambang.gov.ph/"
+    },
+    {
+      "fiscalYear": 2025,
+      "totalAmount": 651584937.22,
+      "legalBasis": "Sangguniang Panlalawigan Resolution No. 43-2025 (General Fund + Special Economic Enterprise)",
+      "status": "Enacted (FY 2025)",
+      "sourceUrl": "https://bayambang.gov.ph/"
+    }
+  ],
+  "recognitions": [
+    {
+      "title": "ISO 9001:2015 Recertification (Quality Management System)",
+      "issuer": "Certification International / 2nd Surveillance Audit",
+      "year": "2026",
+      "category": "Governance"
+    },
+    {
+      "title": "Silver Award — GSIS Seal of Protection",
+      "issuer": "Government Service Insurance System (GSIS)",
+      "year": "2026",
+      "category": "Governance"
+    },
+    {
+      "title": "Seal of Good Local Governance (SGLG) Awardee",
+      "issuer": "Department of the Interior and Local Government (DILG)",
+      "year": "2024",
+      "category": "Governance"
+    },
+    {
+      "title": "COA Unmodified Opinion (Clean Audit)",
+      "issuer": "Commission on Audit (COA)",
+      "year": "2024",
+      "category": "Governance"
+    },
+    {
+      "title": "Full Disclosure Policy (FDP) & Good Financial Housekeeping",
+      "issuer": "DILG",
+      "year": "2024",
+      "category": "Governance"
+    },
+    {
+      "title": "CROWN Award (Consistent Regional Outstanding Winner in Nutrition)",
+      "issuer": "National Nutrition Council (NNC)",
+      "year": "2025",
+      "category": "Health & Nutrition"
+    },
+    {
+      "title": "5-Time Gawad KALASAG Awardee",
+      "issuer": "National Disaster Risk Reduction and Management Council",
+      "year": "2025",
+      "category": "Safety & Environment"
+    },
+    {
+      "title": "Solid Waste Enforcement & Green Governance Excellence Awards",
+      "issuer": "DENR–EMB Ilocos Region",
+      "year": "2025",
+      "category": "Safety & Environment"
+    },
+    {
+      "title": "Top 5 Most Business-Friendly & Economically Competitive LGU (1st–2nd Class)",
+      "issuer": "Philippine Chamber of Commerce and Industry (PCCI) / DTI CMCI",
+      "year": "2024",
+      "category": "Competitiveness"
+    }
+  ],
+  "cmciScore": "Placeholder — a numeric CMCI score is not in the current records. The published competitiveness recognition is listed with the other awards.",
+  "incomeTimeSeries": "Placeholder — a multi-year local income series beyond the FY 2025 and FY 2026 annual budgets is not in the current records."
+}

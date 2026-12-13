@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ExternalLink, FileText, Search } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
 import { ISSUANCES, type Issuance } from '../data/ordinances';
@@ -7,10 +7,15 @@ import { ISSUANCES, type Issuance } from '../data/ordinances';
 export default function OrdinancesPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const [query, setQuery] = useState(searchParams.get('q') ?? '');
-  const [kindFilter, setKindFilter] = useState<'All' | Issuance['kind']>('All');
+  const typeParam = searchParams.get('type');
+  const initialKind: 'All' | Issuance['kind'] =
+    typeParam === 'ordinance' ? 'Ordinance' : typeParam === 'executive_order' ? 'Executive Order' : 'All';
+  const [kindFilter, setKindFilter] = useState<'All' | Issuance['kind']>(initialKind);
+  const resolutionsRequested = typeParam === 'resolution';
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
+    if (resolutionsRequested) return [];
     return ISSUANCES.filter((item) => {
       if (kindFilter !== 'All' && item.kind !== kindFilter) return false;
       if (!q) return true;
@@ -20,7 +25,7 @@ export default function OrdinancesPage() {
         item.category.toLowerCase().includes(q)
       );
     });
-  }, [query, kindFilter]);
+  }, [query, kindFilter, resolutionsRequested]);
 
   return (
     <>
@@ -91,6 +96,12 @@ export default function OrdinancesPage() {
           </div>
         </div>
 
+        {resolutionsRequested && (
+          <p className="mb-4 rounded-xl border border-ed-rule bg-ed-paper p-4 text-sm text-ed-ink-2">
+            Placeholder — Sangguniang Bayan resolutions are not in the current records. Ordinances and executive orders below are the issuances this repository already has.
+          </p>
+        )}
+
         <div className="space-y-4">
           {filtered.map((item) => (
             <article
@@ -113,7 +124,11 @@ export default function OrdinancesPage() {
                     {item.category}
                   </span>
                 </div>
-                <h2 className="font-display font-bold text-lg text-ed-ink">{item.title}</h2>
+                <h2 className="font-display font-bold text-lg text-ed-ink">
+                  <Link to={`/openlgu/${item.id}`} className="hover:underline">
+                    {item.title}
+                  </Link>
+                </h2>
                 <p className="text-sm text-ed-ink-2 mt-1.5 leading-relaxed max-w-3xl">{item.summary}</p>
               </div>
 

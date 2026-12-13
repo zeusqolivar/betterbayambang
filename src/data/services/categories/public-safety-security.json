@@ -1,0 +1,44 @@
+[
+  {
+    "service": "Disaster Preparedness, Rescue Dispatch & Flood Advisories",
+    "slug": "mdrrmo-safety-response",
+    "type": "transaction",
+    "description": "24/7 emergency medical transport, flood monitoring along the Agno River & San Roque Dam releases, rescue operations, and barangay disaster training.",
+    "url": null,
+    "onlineLabel": null,
+    "officeSlug": [
+      "office-of-the-mayor"
+    ],
+    "office": "Municipal Disaster Risk Reduction & Management Office (MDRRMO)",
+    "officeHead": "Genevieve N. Uy",
+    "contact": "(075) 633-1004 · Emergency #4357",
+    "category": {
+      "name": "Public Safety & Security",
+      "slug": "public-safety-security"
+    },
+    "steps": [
+      "Dial #4357 or (075) 633-1004 immediately during emergencies.",
+      "Coordinate with your Barangay DRRMC and follow forced evacuation advisories when issued."
+    ],
+    "requirements": [
+      "Direct call with exact barangay, landmark, and nature of emergency"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "24/7 Emergency Response",
+      "fee": "Free emergency public service",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "1"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

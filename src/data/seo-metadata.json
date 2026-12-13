@@ -1,0 +1,34 @@
+{
+  "/": {
+    "title": "{{portal.name}} | {{lgu.fullName}} | Community Powered Government Portal",
+    "description": "Find services, officials, barangays, budgets, and ordinances for {{lgu.fullName}}, {{lgu.province}}."
+  },
+  "/services": {
+    "title": "Services | {{portal.name}}",
+    "description": "Citizen’s charter services for {{lgu.name}}, with requirements, fees, and steps where published."
+  },
+  "/government": {
+    "title": "Government | {{portal.name}}",
+    "description": "Elected officials, departments, and barangays of {{lgu.fullName}}."
+  },
+  "/transparency": {
+    "title": "Transparency | {{portal.name}}",
+    "description": "Annual budgets, procurement notices, and local projects for {{lgu.name}}."
+  },
+  "/openlgu": {
+    "title": "Ordinances and executive orders | {{portal.name}}",
+    "description": "Local issuances already compiled for {{lgu.fullName}}."
+  },
+  "/statistics": {
+    "title": "Statistics | {{portal.name}}",
+    "description": "Population, land area, and published recognitions for {{lgu.name}}."
+  },
+  "/contact": {
+    "title": "Contact | {{portal.name}}",
+    "description": "Hotlines and the municipal hall address published for {{lgu.name}}."
+  },
+  "/search": {
+    "title": "Search | {{portal.name}}",
+    "description": "Search services, offices, barangays, and issuances for {{lgu.name}}."
+  }
+}

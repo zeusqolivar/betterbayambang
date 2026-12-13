@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "name": "Business, Trade & Investment",
+      "slug": "business-trade-investment",
+      "description": "Business permits, licenses, and local tax payments published for Bayambang."
+    },
+    {
+      "name": "Certificates & Vital Records",
+      "slug": "certificates-vital-records",
+      "description": "Birth, marriage, and death certificates and related civil registry transactions."
+    },
+    {
+      "name": "Taxation & Payments",
+      "slug": "taxation-payments",
+      "description": "Real property tax, community tax, and published e-payment channels."
+    },
+    {
+      "name": "Social Services & Assistance",
+      "slug": "social-services-assistance",
+      "description": "Crisis assistance and social welfare intake for Bayambangueño residents."
+    },
+    {
+      "name": "Health & Wellness",
+      "slug": "health-wellness",
+      "description": "Rural health unit consultations, maternal care, immunization, and nutrition services."
+    },
+    {
+      "name": "Education & Scholarship",
+      "slug": "education-scholarship",
+      "description": "PESO job matching and Bayambang Polytechnic College inquiries already on record."
+    },
+    {
+      "name": "Public Safety & Security",
+      "slug": "public-safety-security",
+      "description": "Disaster response and rescue dispatch published for Bayambang."
+    }
+  ]
+}

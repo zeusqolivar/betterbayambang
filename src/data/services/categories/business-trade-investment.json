@@ -1,0 +1,51 @@
+[
+  {
+    "service": "Business Permit Application & Renewal (iBPLS)",
+    "slug": "business-permit-ibpls",
+    "type": "transaction",
+    "description": "Apply for a new Mayor’s Business Permit or renew an existing permit online via the DICT Integrated Business Permits and Licensing System (iBPLS), with GCash payment integration.",
+    "url": "https://bpbc.ibpls.com/bayambangpangasinan/login",
+    "onlineLabel": "Open iBPLS Business Permit Portal",
+    "officeSlug": [
+      "business-permit-and-licensing-office"
+    ],
+    "office": "Business Permit and Licensing Office (BPLO)",
+    "officeHead": "Atty. Mary Grace Agas",
+    "contact": "(075) 633-1011",
+    "category": {
+      "name": "Business, Trade & Investment",
+      "slug": "business-trade-investment"
+    },
+    "steps": [
+      "Register or log in to the Bayambang iBPLS Online Portal.",
+      "Submit application details and upload scanned supporting clearances.",
+      "Wait for BPLO online assessment and Tax Order of Payment.",
+      "Pay fees via Municipal Treasury Office or integrated GCash channel.",
+      "Download or claim printed Mayor’s Permit at Municipal Hall."
+    ],
+    "requirements": [
+      "DTI Business Name / SEC / CDA Registration",
+      "Barangay Business Clearance from host barangay",
+      "Contract of Lease or Proof of Property Ownership",
+      "Fire Safety Inspection Certificate (BFP) & Sanitary Permit (RHU)",
+      "Prior year Gross Sales / Income Declaration (for renewals)"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "1–2 working days (online via iBPLS)",
+      "fee": "Per Local Revenue Code; GCash e-payment supported",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "5"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

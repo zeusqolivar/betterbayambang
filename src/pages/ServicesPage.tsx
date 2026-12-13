@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { CheckCircle2, Clock, ExternalLink, Phone, Search, Wallet } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
 import { MUNICIPAL_SERVICES, type MunicipalService } from '../data/services';
 import { MUNICIPALITY_INFO } from '../data/municipality';
+import serviceCatalog from '../data/services/services.json';
 
 const CATEGORIES: Array<'All' | MunicipalService['category']> = [
   'All',
@@ -19,11 +20,18 @@ export default function ServicesPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const [query, setQuery] = useState(searchParams.get('q') ?? '');
   const [selectedCategory, setSelectedCategory] = useState<'All' | MunicipalService['category']>('All');
+  const categorySlug = searchParams.get('category');
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const allowed = new Set(
+      serviceCatalog
+        .filter((service) => !categorySlug || service.category.slug === categorySlug)
+        .map((service) => service.slug),
+    );
     return MUNICIPAL_SERVICES.filter((s) => {
-      const catMatch = selectedCategory === 'All' || s.category === selectedCategory;
+      if (!allowed.has(s.id)) return false;
+      const catMatch = categorySlug || selectedCategory === 'All' || s.category === selectedCategory;
       if (!catMatch) return false;
       if (!q) return true;
       return (
@@ -33,7 +41,7 @@ export default function ServicesPage() {
         s.requirements.some((r) => r.toLowerCase().includes(q))
       );
     });
-  }, [query, selectedCategory]);
+  }, [query, selectedCategory, categorySlug]);
 
   return (
     <>
@@ -129,7 +137,11 @@ export default function ServicesPage() {
                         {srv.office} · Head: {srv.officeHead}
                       </span>
                     </div>
-                    <h2 className="font-display text-xl sm:text-2xl font-bold text-ed-ink">{srv.title}</h2>
+                    <h2 className="font-display text-xl sm:text-2xl font-bold text-ed-ink">
+                      <Link to={`/services/${srv.id}`} className="hover:underline">
+                        {srv.title}
+                      </Link>
+                    </h2>
                     <p className="text-sm sm:text-base text-ed-ink-2 mt-2 leading-relaxed max-w-3xl">
                       {srv.summary}
                     </p>

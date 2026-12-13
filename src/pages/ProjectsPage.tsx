@@ -1,5 +1,7 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Award, Compass, History, Landmark, TrendingDown } from 'lucide-react';
+import { slugify } from '../lib/slug';
 import PageHeader from '../components/PageHeader';
 import { BPRP_METRICS, HERITAGE_HIGHLIGHTS, MAJOR_PROJECTS, type MajorProject } from '../data/projects';
 import { MUNICIPALITY_INFO, RECOGNITIONS } from '../data/municipality';
@@ -30,6 +32,9 @@ export default function ProjectsPage() {
       />
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-12">
+        <p className="rounded-xl border border-ed-rule bg-ed-paper p-4 text-sm text-ed-ink-2">
+          Placeholder — the template’s live DPWH project index is not connected. The projects on this page are the local records already stored in this repository.
+        </p>
         {/* BPRP Impact Banner */}
         <div className="bg-ed-paper rounded-2xl border border-ed-rule p-6 sm:p-8 shadow-xs">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
@@ -123,7 +128,11 @@ export default function ProjectsPage() {
                       {p.status}
                     </span>
                   </div>
-                  <h3 className="font-display font-bold text-lg text-ed-ink">{p.title}</h3>
+                  <h3 className="font-display font-bold text-lg text-ed-ink">
+                    <Link to={`/transparency/infrastructure/${slugify(p.title)}`} className="hover:underline">
+                      {p.title}
+                    </Link>
+                  </h3>
                   <p className="text-sm text-ed-ink-2 mt-2 leading-relaxed">{p.impact}</p>
                 </div>
 

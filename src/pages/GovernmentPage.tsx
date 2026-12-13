@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, NavLink, useLocation, useSearchParams } from 'react-router-dom';
 import { Building2, Mail, MapPin, Phone, Search, Users } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
 import {
@@ -8,25 +8,20 @@ import {
   SANGGUNIANG_BAYAN_MEMBERS,
 } from '../data/officials';
 import { BARANGAYS } from '../data/barangays';
+import { slugify } from '../lib/slug';
 
-type GovTab = 'executive' | 'legislative' | 'departments' | 'barangays';
+type GovSection = 'elected' | 'departments' | 'barangays';
 
 export default function GovernmentPage() {
-  const [searchParams, setSearchParams] = useSearchParams();
-  const initialTab = (searchParams.get('tab') as GovTab) || 'executive';
-  const [tab, setTab] = useState<GovTab>(
-    ['executive', 'legislative', 'departments', 'barangays'].includes(initialTab)
-      ? initialTab
-      : 'executive'
-  );
+  const [searchParams] = useSearchParams();
+  const { pathname } = useLocation();
+  const section: GovSection = pathname.startsWith('/government/barangays')
+    ? 'barangays'
+    : pathname.startsWith('/government/departments')
+      ? 'departments'
+      : 'elected';
   const [query, setQuery] = useState(searchParams.get('q') ?? '');
   const [districtFilter, setDistrictFilter] = useState<number | 'All'>('All');
-
-  const switchTab = (next: GovTab) => {
-    setTab(next);
-    setQuery('');
-    setSearchParams({ tab: next });
-  };
 
   const filteredDepartments = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -75,38 +70,29 @@ export default function GovernmentPage() {
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
         {/* Tabs */}
-        <div
-          className="flex flex-wrap gap-2 border-b border-ed-rule pb-4 mb-6"
-          role="tablist"
-          aria-label="Government sections"
-        >
+        <div className="flex flex-wrap gap-2 border-b border-ed-rule pb-4 mb-6" aria-label="Government sections">
           {(
             [
-              { id: 'executive', label: 'Executive Leadership' },
-              { id: 'legislative', label: `Sangguniang Bayan (${SANGGUNIANG_BAYAN_MEMBERS.length})` },
-              { id: 'departments', label: `Department Heads (${DEPARTMENT_HEADS.length})` },
-              { id: 'barangays', label: `77 Barangays Directory` },
+              { id: 'elected', href: '/government/elected-officials', label: 'Elected Officials' },
+              { id: 'departments', href: '/government/departments', label: `Departments (${DEPARTMENT_HEADS.length})` },
+              { id: 'barangays', href: '/government/barangays', label: '77 Barangays' },
             ] as const
           ).map((item) => (
-            <button
+            <NavLink
               key={item.id}
-              type="button"
-              role="tab"
-              aria-selected={tab === item.id}
-              onClick={() => switchTab(item.id)}
-              className={`min-h-11 px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer transition-colors ${
-                tab === item.id
+              to={item.href}
+              className={`min-h-11 px-4 py-2 rounded-xl text-sm font-semibold transition-colors ${
+                section === item.id
                   ? 'bg-ed-navy text-white shadow-xs'
                   : 'bg-ed-paper text-ed-ink-2 border border-ed-rule hover:bg-ed-paper-3'
               }`}
             >
               {item.label}
-            </button>
+            </NavLink>
           ))}
         </div>
 
-        {/* Executive Tab */}
-        {tab === 'executive' && (
+        {section === 'elected' && (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {EXECUTIVE_OFFICIALS.map((official) => (
               <article
@@ -145,7 +131,7 @@ export default function GovernmentPage() {
         )}
 
         {/* Legislative Tab */}
-        {tab === 'legislative' && (
+        {section === 'elected' && (
           <div className="space-y-6">
             <div className="relative max-w-md">
               <Search className="w-4 h-4 text-ed-ink-3 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -203,7 +189,7 @@ export default function GovernmentPage() {
         )}
 
         {/* Department Heads Tab */}
-        {tab === 'departments' && (
+        {section === 'departments' && (
           <div className="space-y-6">
             <div className="relative max-w-md">
               <Search className="w-4 h-4 text-ed-ink-3 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -233,7 +219,11 @@ export default function GovernmentPage() {
                       </span>
                       <Building2 className="w-4 h-4 text-ed-ink-4" />
                     </div>
-                    <h2 className="font-display font-bold text-base text-ed-ink">{dept.name}</h2>
+                    <h2 className="font-display font-bold text-base text-ed-ink">
+                      <Link to={`/government/departments/${slugify(dept.office)}`} className="hover:underline">
+                        {dept.name}
+                      </Link>
+                    </h2>
                     <p className="text-xs font-medium text-ed-navy mt-0.5">{dept.title}</p>
                     <p className="text-xs text-ed-ink-3 mt-1">{dept.office}</p>
                   </div>
@@ -259,7 +249,7 @@ export default function GovernmentPage() {
         )}
 
         {/* 77 Barangays Tab */}
-        {tab === 'barangays' && (
+        {section === 'barangays' && (
           <div className="space-y-6">
             <div className="bg-ed-paper rounded-2xl p-4 border border-ed-rule flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
               <div className="relative flex-1 max-w-md">
@@ -332,7 +322,11 @@ export default function GovernmentPage() {
                   <tbody className="divide-y divide-ed-rule">
                     {filteredBarangays.map((b) => (
                       <tr key={`${b.district}-${b.name}`} className="hover:bg-ed-paper-2">
-                        <td className="py-3 px-5 font-semibold text-ed-ink">{b.name}</td>
+                        <td className="py-3 px-5 font-semibold text-ed-ink">
+                          <Link to={`/government/barangays/${slugify(b.name)}`} className="hover:underline">
+                            {b.name}
+                          </Link>
+                        </td>
                         <td className="py-3 px-4 font-mono-label text-xs text-ed-ink-2">
                           District {b.district}
                         </td>

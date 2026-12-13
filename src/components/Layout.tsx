@@ -1,39 +1,32 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import {
-  ExternalLink,
-  Menu,
-  PhoneCall,
-  Search,
-  ShieldCheck,
-  X,
-} from 'lucide-react';
-import { MUNICIPALITY_INFO } from '../data/municipality';
+import { ChevronDown, ExternalLink, Menu, PhoneCall, Search, X } from 'lucide-react';
+import { Button } from '@bettergov/kapwa/button';
+import { config } from '../lib/lguConfig';
+import { footerNavigation, mainNavigation } from '../data/navigation';
 import SearchModal from './SearchModal';
 
-const NAV_ITEMS = [
-  { to: '/', label: 'Overview', end: true },
-  { to: '/services', label: 'Services' },
-  { to: '/budget', label: 'Budget & Bids' },
-  { to: '/government', label: 'Officials & 77 Barangays' },
-  { to: '/ordinances', label: 'Ordinances' },
-  { to: '/projects', label: 'Projects & Profile' },
-  { to: '/contact', label: 'Contact' },
-];
+function isCurrent(pathname: string, href: string) {
+  const path = href.split('?')[0];
+  if (path === '/') return pathname === '/';
+  return pathname === path || pathname.startsWith(`${path}/`);
+}
 
 export default function Layout({ children }: { children: ReactNode }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<string | null>(null);
   const location = useLocation();
 
   useEffect(() => {
     setMobileOpen(false);
+    setOpenMenu(null);
   }, [location.pathname, location.search]);
 
   useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-        e.preventDefault();
+    const onKeyDown = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
         setSearchOpen(true);
       }
     };
@@ -42,110 +35,89 @@ export default function Layout({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <div className="min-h-screen flex flex-col bg-ed-paper-2 text-ed-ink">
+    <div className="min-h-screen flex flex-col bg-kapwa-bg-surface-raised text-kapwa-text-strong">
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
 
-      {/* Civic Utility Bar */}
-      <div className="bg-ed-ink text-white text-xs border-b border-white/10">
+      <div className="bg-kapwa-bg-surface-bold text-kapwa-text-inverse text-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-3 flex-wrap">
-            <span className="inline-flex items-center gap-1.5 font-medium text-white/95">
-              <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-              Independent Civic Transparency Portal · BetterGov.ph BetterLGU
-            </span>
-            <span className="hidden md:inline text-white/40">|</span>
-            <a
-              href="tel:#4357"
-              className="inline-flex items-center gap-1 text-amber-300 hover:text-amber-200 font-medium transition-colors"
-            >
-              <PhoneCall className="w-3.5 h-3.5 shrink-0" />
-              Emergency #4357 · MDRRMO (075) 633-1004
-            </a>
-          </div>
-          <div className="flex items-center gap-4">
-            <a
-              href={MUNICIPALITY_INFO.officialWebsite}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 text-white/85 hover:text-white transition-colors"
-            >
-              Official bayambang.gov.ph
-              <ExternalLink className="w-3 h-3" />
-            </a>
-            <a
-              href={MUNICIPALITY_INFO.betterGov.guideUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="hidden sm:inline-flex items-center gap-1 text-white/85 hover:text-white transition-colors"
-            >
-              BetterLGU Guide
-              <ExternalLink className="w-3 h-3" />
-            </a>
-          </div>
+          <span>Independent civic portal · BetterGov.ph BetterLGU · Not the official LGU website</span>
+          <a href="tel:#4357" className="inline-flex items-center gap-1 text-kapwa-text-warning font-medium">
+            <PhoneCall className="w-3.5 h-3.5" />
+            Emergency #4357 · MDRRMO (075) 633-1004
+          </a>
         </div>
       </div>
 
-      {/* Primary Header */}
-      <header className="sticky top-0 z-40 bg-ed-paper border-b border-ed-rule shadow-xs">
+      <header className="sticky top-0 z-40 bg-kapwa-bg-surface border-b border-kapwa-border-weak">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-between h-16 sm:h-18 gap-3">
-            <Link to="/" className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1 lg:flex-initial group">
-              <img
-                src="/favicon.svg"
-                alt="BetterBayambang Emblem"
-                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-xs shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-base sm:text-lg leading-tight text-ed-ink group-hover:text-ed-navy transition-colors truncate">
-                  BetterBayambang
-                </div>
-                <div className="text-[11px] font-medium text-ed-ink-3 tracking-wide truncate">
-                  Bayambang, Pangasinan
-                </div>
-              </div>
+          <div className="flex items-center justify-between h-16 gap-3">
+            <Link to="/" className="flex items-center gap-2.5 min-w-0">
+              <img src={config.portal.navbarLogoPath} alt="" className="w-9 h-9 rounded-xl shrink-0" />
+              <span className="min-w-0">
+                <span className="block font-display font-bold leading-tight truncate">{config.portal.footerBrandName}</span>
+                <span className="block text-[11px] text-kapwa-text-disabled truncate">
+                  {config.lgu.name}, {config.lgu.province}
+                </span>
+              </span>
             </Link>
 
-            <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
-              {NAV_ITEMS.map((item) => (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  end={item.end}
-                  className={({ isActive }) =>
-                    `px-3 py-2 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
-                      isActive
-                        ? 'bg-ed-navy-tint text-ed-navy-ink font-semibold'
-                        : 'text-ed-ink-2 hover:text-ed-navy hover:bg-ed-paper-2'
-                    }`
-                  }
+            <nav className="hidden xl:flex items-center gap-1" aria-label="Main navigation">
+              {mainNavigation.map((item) => (
+                <div
+                  key={item.href}
+                  className="relative"
+                  onMouseEnter={() => setOpenMenu(item.label)}
+                  onMouseLeave={() => setOpenMenu(null)}
                 >
-                  {item.label}
-                </NavLink>
+                  <NavLink
+                    to={item.href}
+                    className={() =>
+                      `px-3 py-2 rounded-lg text-sm font-medium inline-flex items-center gap-1 ${
+                        isCurrent(location.pathname, item.href)
+                          ? 'bg-kapwa-bg-brand-weak text-kapwa-text-brand font-semibold'
+                          : 'text-kapwa-text-support hover:bg-kapwa-bg-hover'
+                      }`
+                    }
+                  >
+                    {item.label}
+                    {item.children && <ChevronDown className="w-3.5 h-3.5" />}
+                  </NavLink>
+                  {item.children && openMenu === item.label && (
+                    <div className="absolute left-0 top-full z-50 min-w-64 rounded-xl border border-kapwa-border-weak bg-kapwa-bg-surface p-2 shadow-lg">
+                      {item.children.map((child) => (
+                        <Link
+                          key={child.href}
+                          to={child.href}
+                          className="block rounded-lg px-3 py-2 text-sm text-kapwa-text-support hover:bg-kapwa-bg-hover"
+                        >
+                          {child.label}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
               ))}
             </nav>
 
-            <div className="flex items-center gap-2 shrink-0">
-              <button
+            <div className="flex items-center gap-2">
+              <Button
                 type="button"
-                onClick={() => setSearchOpen(true)}
+                variant="outline"
+                size="sm"
                 aria-label="Search portal records"
-                className="min-h-11 px-3 py-2 rounded-lg border border-ed-rule bg-ed-paper-2 hover:bg-ed-paper-3 text-ed-ink-2 text-sm inline-flex items-center gap-2 cursor-pointer transition-colors"
+                onClick={() => setSearchOpen(true)}
+                leftIcon={<Search className="w-4 h-4" />}
               >
-                <Search className="w-4 h-4 text-ed-navy" />
                 <span className="hidden sm:inline">Search</span>
-                <kbd className="hidden xl:inline-block text-[10px] font-mono-label px-1.5 py-0.5 rounded bg-ed-paper border border-ed-rule text-ed-ink-3">
-                  ⌘K
-                </kbd>
-              </button>
-
+              </Button>
               <button
                 type="button"
-                onClick={() => setMobileOpen((prev) => !prev)}
+                className="xl:hidden min-w-11 min-h-11 inline-flex items-center justify-center rounded-lg border border-kapwa-border-weak"
                 aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
                 aria-expanded={mobileOpen}
-                className="lg:hidden min-w-11 min-h-11 inline-flex items-center justify-center rounded-lg border border-ed-rule text-ed-ink hover:bg-ed-paper-2 cursor-pointer transition-colors"
+                onClick={() => setMobileOpen((open) => !open)}
               >
                 {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
@@ -153,28 +125,27 @@ export default function Layout({ children }: { children: ReactNode }) {
           </div>
         </div>
 
-        {/* Mobile Drawer */}
         {mobileOpen && (
-          <nav
-            className="lg:hidden bg-ed-paper border-t border-ed-rule px-4 py-3 space-y-1"
-            aria-label="Mobile navigation"
-          >
-            {NAV_ITEMS.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.end}
-                className={({ isActive }) =>
-                  `block px-3 py-2.5 rounded-lg text-base font-medium transition-colors ${
-                    isActive
-                      ? 'bg-ed-navy-tint text-ed-navy-ink font-semibold'
-                      : 'text-ed-ink-2 hover:bg-ed-paper-2'
-                  }`
-                }
-              >
-                {item.label}
-              </NavLink>
+          <nav className="xl:hidden border-t border-kapwa-border-weak px-4 py-3 space-y-2" aria-label="Mobile navigation">
+            {mainNavigation.map((item) => (
+              <div key={item.href}>
+                <NavLink to={item.href} className="block px-3 py-2 rounded-lg font-medium">
+                  {item.label}
+                </NavLink>
+                {item.children && (
+                  <div className="pl-4">
+                    {item.children.map((child) => (
+                      <Link key={child.href} to={child.href} className="block px-3 py-1.5 text-sm text-kapwa-text-support">
+                        {child.label}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
             ))}
+            <Link to="/contact" className="block px-3 py-2 rounded-lg font-medium">
+              Contact
+            </Link>
           </nav>
         )}
       </header>
@@ -183,136 +154,48 @@ export default function Layout({ children }: { children: ReactNode }) {
         {children}
       </main>
 
-      {/* Civic Footer */}
-      <footer className="bg-ed-ink text-white mt-16 border-t border-ed-rule">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/15">
-            <div className="lg:col-span-2">
-              <div className="flex items-center gap-3 mb-4">
-                <img src="/favicon.svg" alt="" className="w-10 h-10 rounded-xl" />
-                <div>
-                  <div className="font-display font-bold text-lg">BetterBayambang</div>
-                  <div className="text-xs text-slate-300">
-                    Community-Run Transparency Portal · Municipality of Bayambang, Pangasinan
-                  </div>
-                </div>
+      <footer className="mt-16 bg-kapwa-bg-surface-bold text-kapwa-text-inverse">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-8">
+            <div className="xl:col-span-1">
+              <div className="font-display text-lg font-bold">{footerNavigation.brand.title}</div>
+              <p className="mt-3 text-sm text-kapwa-text-inverse-subtle leading-relaxed">{footerNavigation.brand.description}</p>
+              <p className="mt-4 text-sm font-semibold text-kapwa-text-success">{footerNavigation.brand.cost}</p>
+              <p className="mt-3 text-xs text-kapwa-text-inverse-subtle">{config.portal.domainStatus}</p>
+            </div>
+            {footerNavigation.mainSections.map((section) => (
+              <div key={section.title}>
+                <h2 className="text-sm font-semibold uppercase tracking-wide text-kapwa-text-inverse-subtle">{section.title}</h2>
+                <ul className="mt-3 space-y-2 text-sm">
+                  {section.links.map((link) => (
+                    <li key={link.href}>
+                      {link.href.startsWith('/') ? (
+                        <Link to={link.href} className="hover:underline">
+                          {link.label}
+                        </Link>
+                      ) : (
+                        <a href={link.href} target={link.target} rel="noreferrer" className="inline-flex items-center gap-1 hover:underline">
+                          {link.label}
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <p className="text-sm text-slate-300 max-w-lg leading-relaxed">
-                An independent, open-source civic transparency portal built following the{' '}
-                <a
-                  href={MUNICIPALITY_INFO.betterGov.guideUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="underline text-white hover:text-amber-300"
-                >
-                  BetterGov.ph BetterLGU Guide
-                </a>
-                . Designed to make public budgets, officials, ordinances, 77 barangays, and
-                municipal services clear and accessible for every Bayambangueño.
-              </p>
-              <div className="mt-5 inline-flex items-center gap-2 bg-white/10 border border-white/15 px-4 py-2.5 rounded-xl text-sm">
-                <span className="text-slate-200">Cost to the People of the Philippines:</span>
-                <span className="font-bold text-emerald-400">₱0</span>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="font-display font-semibold text-sm uppercase tracking-wider text-slate-300 mb-3">
-                Portal Sections
-              </h3>
-              <ul className="space-y-2.5 text-sm text-slate-200">
-                <li>
-                  <Link to="/services" className="hover:text-white hover:underline">
-                    Citizen&apos;s Charter &amp; Services
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/budget" className="hover:text-white hover:underline">
-                    FY 2025–2026 Budget &amp; Procurement
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/government" className="hover:text-white hover:underline">
-                    Officials &amp; 77 Barangays
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/ordinances" className="hover:text-white hover:underline">
-                    Ordinances &amp; Executive Orders
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/projects" className="hover:text-white hover:underline">
-                    Projects, BPRP &amp; Heritage
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-display font-semibold text-sm uppercase tracking-wider text-slate-300 mb-3">
-                Official &amp; Ecosystem Links
-              </h3>
-              <ul className="space-y-2.5 text-sm text-slate-200">
-                <li>
-                  <a
-                    href={MUNICIPALITY_INFO.officialWebsite}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 hover:text-white hover:underline"
-                  >
-                    bayambang.gov.ph
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={MUNICIPALITY_INFO.eServices.onlineBusinessPermit}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 hover:text-white hover:underline"
-                  >
-                    iBPLS Online Business Permits
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={MUNICIPALITY_INFO.eServices.documentManagement}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 hover:text-white hover:underline"
-                  >
-                    ModernDMS Document Tracking
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={MUNICIPALITY_INFO.betterGov.directoryUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 hover:text-white hover:underline"
-                  >
-                    BetterLGU Directory
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </li>
-                <li>
-                  <Link to="/contact" className="hover:text-white hover:underline">
-                    Hotlines &amp; BetterLGU Checklist
-                  </Link>
-                </li>
-              </ul>
-            </div>
+            ))}
           </div>
-
-          <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
+          <div className="mt-8 pt-6 border-t border-white/15 flex flex-col sm:flex-row gap-3 justify-between text-xs text-kapwa-text-inverse-subtle">
             <p>
-              Public data compiled from LGU Bayambang, Sangguniang Panlalawigan of Pangasinan, PSA,
-              COA &amp; DILG public records. Independent civic project · No custom domain configured yet.
+              Public data already compiled in this repository from bayambang.gov.ph and related public records. This site is not an official government website.
             </p>
-            <p className="font-mono-label">MIT / CC BY 4.0 · ZIP 2423</p>
+            <div className="flex gap-4">
+              {footerNavigation.socialLinks.map((link) => (
+                <a key={link.href} href={link.href} target={link.target} rel="noreferrer" className="hover:underline">
+                  {link.label}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </footer>

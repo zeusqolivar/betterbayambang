@@ -1,0 +1,45 @@
+[
+  {
+    "service": "Job Placement (PESO), TUPAD/SPES & Bayambang Polytechnic College",
+    "slug": "peso-employment-bpc",
+    "type": "transaction",
+    "description": "Local and overseas job matching, DOLE TUPAD/GIP/SPES facilitation, livelihood referrals, and tuition-free degree programs (including BS Agribusiness) at Bayambang Polytechnic College.",
+    "url": null,
+    "onlineLabel": null,
+    "officeSlug": [
+      "municipal-employment-services-office-peso"
+    ],
+    "office": "Municipal Employment Services Office (MESO/PESO) & BPC",
+    "officeHead": "Gernalyn Santos / Dr. Rafael Limueco Saygo",
+    "contact": "(075) 633-1008 · BPC/MTICAO: (075) 633-1010",
+    "category": {
+      "name": "Education & Scholarship",
+      "slug": "education-scholarship"
+    },
+    "steps": [
+      "Register at MESO/PESO office or attend Municipal Job Fairs.",
+      "For BPC scholarships, inquire at Bayambang Polytechnic College admissions desk."
+    ],
+    "requirements": [
+      "Updated Resume / Bio-data and Valid ID",
+      "School credentials & proof of family income (for BPC / SPES)"
+    ],
+    "faqs": [],
+    "relatedServices": [],
+    "quickInfo": {
+      "processingTime": "Walk-in & periodic recruitment schedules",
+      "fee": "Free placement services; tuition-free BPC scholarship slots for qualified indigent students",
+      "whoCanApply": "Placeholder — not stated in current Bayambang records",
+      "appointmentType": "Placeholder — not stated in current Bayambang records",
+      "validity": "Placeholder — not stated in current Bayambang records",
+      "documents": "2"
+    },
+    "updatedAt": null,
+    "sources": [
+      {
+        "name": "Municipality of Bayambang official website",
+        "url": "https://bayambang.gov.ph/citizens-charter/"
+      }
+    ]
+  }
+]

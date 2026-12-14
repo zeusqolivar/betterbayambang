@@ -3,6 +3,7 @@ import { Banner } from '@bettergov/kapwa/banner';
 import { Card, CardContent } from '@bettergov/kapwa/card';
 import PageHeader from '../components/PageHeader';
 import { config } from '../lib/lguConfig';
+import { sourceLabel } from '../lib/sourceLabel';
 import { usePageMeta } from '../lib/usePageMeta';
 import { mainNavigation } from '../data/navigation';
 import profile from '../data/about/profile.json';
@@ -115,7 +116,10 @@ export function StatisticsPage({ section }: { section: 'demographics' | 'competi
               <ul className="space-y-2 text-sm">
                 {financial.annualBudgets.map((budget) => (
                   <li key={budget.fiscalYear}>
-                    FY {budget.fiscalYear}: ₱{budget.totalAmount.toLocaleString('en-PH')} — {budget.status}
+                    FY {budget.fiscalYear}: ₱{budget.totalAmount.toLocaleString('en-PH')} — {budget.status}{' '}
+                    <a href={budget.sourceUrl} className="text-kapwa-text-brand underline break-all" target="_blank" rel="noreferrer">
+                      {sourceLabel(budget.sourceUrl)}
+                    </a>
                   </li>
                 ))}
               </ul>

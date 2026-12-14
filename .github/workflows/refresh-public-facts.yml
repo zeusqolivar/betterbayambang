@@ -1,0 +1,64 @@
+name: Refresh public facts
+
+on:
+  schedule:
+    # 06:00 Asia/Manila (UTC+8). GitHub may start the run later than the cron minute.
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-public-facts
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch official public facts
+        run: npm run refresh:facts | tee "$RUNNER_TEMP/refresh-summary.md"
+
+      - name: Publish the job summary
+        if: always()
+        run: cat "$RUNNER_TEMP/refresh-summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build with the refreshed facts
+        run: npm run build
+
+      - name: Commit and push when cited facts changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            src/data/live/news.json \
+            src/data/live/budgets.json \
+            src/data/live/procurement.json \
+            src/data/live/refresh-report.json \
+            src/data/transparency/financial.json \
+            src/data/transparency/procurement.json \
+            src/data/transparency/projects.json \
+            src/data/statistics/profile.json
+          if git diff --cached --quiet; then
+            echo "No cited fact changes to commit." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git commit -m "Refresh Bayambang public facts from official sources"
+          git push origin main

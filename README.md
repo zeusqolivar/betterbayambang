@@ -46,6 +46,12 @@ Per [BetterLGU Guide Step 5 & 6](https://lgu.bettergov.ph/guide):
 - **Vercel**: Connect the `betterbayambang` GitHub repo — `vercel.json` is preconfigured for SPA routing (`betterbayambang.vercel.app`).
 - **Netlify / GitHub Pages**: Run `npm run build` and deploy the `dist/` directory.
 
+## Daily public-fact refresh
+
+`.github/workflows/refresh-public-facts.yml` runs every day at 06:00 Asia/Manila (`0 22 * * *` UTC) and when someone starts it with `workflow_dispatch`. It runs `npm run refresh:facts`, then `npm run build`, and pushes a commit to `main` only when cited news, budget, or procurement data changed.
+
+The script reads the public WordPress JSON on [bayambang.gov.ph](https://bayambang.gov.ph). It does not use paid APIs or repository secrets. If a source blocks the fetch or the figure is ambiguous, the last stored value stays and the gap is written to `src/data/live/refresh-report.json` and to the Actions job summary.
+
 ## Data Sources
 
 All municipal records are compiled from public sources:

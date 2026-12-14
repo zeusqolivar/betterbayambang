@@ -1,0 +1,76 @@
+{
+  "cadence": "Daily at 06:00 Asia/Manila via GitHub Actions cron 0 22 * * * UTC, plus workflow_dispatch.",
+  "rules": [
+    "Only figures and headlines copied from a fetched public page are written.",
+    "Ambiguous or missing sources leave the stored value in place and add a gap here."
+  ],
+  "gaps": [
+    {
+      "topic": "FY 2026 operative status",
+      "detail": "The stored legal basis mentions an operative declaration that the confirming LGU article does not restate. The stored legal basis was left unchanged.",
+      "sourceUrl": "https://bayambang.gov.ph/annual-budget-at-aip-ng-lgu-bayambang-aprubado-sa-committee-hearing-ng-sp/"
+    },
+    {
+      "topic": "Newer annual budget",
+      "detail": "No approved municipal annual budget newer than FY 2026 with a centavo total was found on bayambang.gov.ph.",
+      "sourceUrl": "https://bayambang.gov.ph/"
+    },
+    {
+      "topic": "Older procurement plans",
+      "detail": "Indicative annual procurement plans, and plans whose title does not state 2026, were not added. Plans already stored were kept.",
+      "sourceUrl": "https://bayambang.gov.ph/app/"
+    },
+    {
+      "topic": "San Gabriel II–Pantol farm-to-market road",
+      "detail": "SOMA 2026 states both a ₱284-million Phase 2 figure and a P319.18-million road opening and concreting figure. The stored ₱319,180,000 was left in place because the page does not say one replaces the other.",
+      "sourceUrl": "https://bayambang.gov.ph/soma-2026/"
+    },
+    {
+      "topic": "Wawa Bridge",
+      "detail": "SOMA 2026 describes DPWH funding as approximately 300 million pesos. The stored ~₱300,000,000 was not replaced with an exact centavo amount.",
+      "sourceUrl": "https://bayambang.gov.ph/soma-2026/"
+    }
+  ],
+  "skippedSources": [
+    {
+      "source": "Bureau of Local Government Finance",
+      "url": "https://blgf.gov.ph/",
+      "reason": "No Bayambang budget figure was read. Stored budget amounts were kept."
+    },
+    {
+      "source": "Commission on Audit",
+      "url": "https://www.coa.gov.ph/",
+      "reason": "No Bayambang audit figure was read. Stored audit notes were kept."
+    },
+    {
+      "source": "Department of Budget and Management",
+      "url": "https://www.dbm.gov.ph/",
+      "reason": "No Bayambang SAAOB figure was read. A full SAAOB series was not added."
+    },
+    {
+      "source": "Department of Public Works and Highways",
+      "url": "https://www.dpwh.gov.ph/",
+      "reason": "No Bayambang project-cost feed was read. Stored project amounts were kept."
+    },
+    {
+      "source": "LGU Facebook (Balon Bayambang)",
+      "url": "https://www.facebook.com/BalonBayambang",
+      "reason": "The public page is not a stable post feed without an access token. No token is configured. Official website posts were used instead."
+    },
+    {
+      "source": "Official Gazette",
+      "url": "https://www.officialgazette.gov.ph/",
+      "reason": "No Bayambang issuance was read. Stored ordinances were kept."
+    },
+    {
+      "source": "PhilGEPS",
+      "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/SplashOpenOpportunitiesUI.aspx?menuIndex=3",
+      "reason": "No municipality-filtered Bayambang notice list was read. LGU bids notices were kept."
+    },
+    {
+      "source": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/",
+      "reason": "No newer municipal PSA figure was read. Stored 2020 population and 2021 poverty figures were kept."
+    }
+  ]
+}

@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "vite",
     "export:data": "tsx scripts/export-lgu-data.ts",
+    "refresh:facts": "tsx scripts/refresh-public-facts.ts",
     "build": "tsx scripts/export-lgu-data.ts && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"

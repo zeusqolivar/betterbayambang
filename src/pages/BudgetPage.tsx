@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { CheckCircle, ExternalLink, FileSpreadsheet, Landmark, Search, ShieldCheck } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
+import { sourceLabel } from '../lib/sourceLabel';
 import {
   ANNUAL_BUDGETS,
   PROCUREMENT_ITEMS,
@@ -21,12 +22,12 @@ export default function BudgetPage() {
   const [query, setQuery] = useState(searchParams.get('q') ?? '');
   const [procFilter, setProcFilter] = useState<'All' | ProcurementItem['type']>('All');
 
-  const fy2026 = ANNUAL_BUDGETS[0];
-  const fy2025 = ANNUAL_BUDGETS[1];
-  const fy2026GeneralFund = fy2026.generalFund ?? 0;
-  const fy2026See = fy2026.specialEconomicEnterprise ?? 0;
-  const gfShare = (fy2026GeneralFund / fy2026.totalAmount) * 100;
-  const seeShare = (fy2026See / fy2026.totalAmount) * 100;
+  const latestBudget = ANNUAL_BUDGETS[0];
+  const previousBudget = ANNUAL_BUDGETS[1];
+  const latestGeneralFund = latestBudget.generalFund ?? 0;
+  const latestSee = latestBudget.specialEconomicEnterprise ?? 0;
+  const gfShare = (latestGeneralFund / latestBudget.totalAmount) * 100;
+  const seeShare = (latestSee / latestBudget.totalAmount) * 100;
 
   const filteredProcurement = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -70,18 +71,26 @@ export default function BudgetPage() {
                   Approved Municipal Appropriation
                 </div>
                 <h2 className="font-display text-2xl font-bold text-ed-ink mt-0.5">
-                  FY 2026 Annual Budget Breakdown
+                  FY {latestBudget.fiscalYear} Annual Budget Breakdown
                 </h2>
               </div>
               <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-semibold">
-                {fy2026.status}
+                {latestBudget.status}
               </span>
             </div>
 
             <div className="text-3xl sm:text-4xl font-display font-extrabold text-ed-ink">
-              {formatPeso(fy2026.totalAmount)}
+              {formatPeso(latestBudget.totalAmount)}
             </div>
-            <p className="text-xs sm:text-sm text-ed-ink-3 mt-1">{fy2026.legalBasis}</p>
+            <p className="text-xs sm:text-sm text-ed-ink-3 mt-1">{latestBudget.legalBasis}</p>
+            <a
+              href={latestBudget.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-1 inline-block text-xs text-ed-navy underline break-all"
+            >
+              {sourceLabel(latestBudget.sourceUrl)}
+            </a>
 
             {/* Accessible Stacked Proportional Bar */}
             <div className="mt-6">
@@ -105,7 +114,7 @@ export default function BudgetPage() {
                     General Fund ({gfShare.toFixed(1)}%)
                   </div>
                   <div className="font-display font-bold text-xl text-ed-ink mt-1">
-                    {formatPeso(fy2026GeneralFund)}
+                    {formatPeso(latestGeneralFund)}
                   </div>
                 </div>
                 <div className="p-4 rounded-xl bg-ed-paper-2 border border-ed-rule">
@@ -114,7 +123,7 @@ export default function BudgetPage() {
                     Special Economic Enterprise ({seeShare.toFixed(1)}%)
                   </div>
                   <div className="font-display font-bold text-xl text-ed-ink mt-1">
-                    {formatPeso(fy2026See)}
+                    {formatPeso(latestSee)}
                   </div>
                 </div>
               </div>
@@ -128,19 +137,36 @@ export default function BudgetPage() {
                 <ShieldCheck className="w-4 h-4 text-ed-sage" />
                 Audit &amp; Year-on-Year Comparison
               </div>
-              <h2 className="font-display text-xl font-bold text-ed-ink mt-1">FY 2025 vs. FY 2026</h2>
+              <h2 className="font-display text-xl font-bold text-ed-ink mt-1">
+                FY {previousBudget.fiscalYear} vs. FY {latestBudget.fiscalYear}
+              </h2>
 
               <dl className="mt-4 space-y-3 text-sm">
                 <div className="p-3.5 rounded-xl bg-ed-paper-2 border border-ed-rule">
-                  <dt className="text-xs text-ed-ink-3">FY 2025 Enacted Budget (SP Res. No. 43-2025)</dt>
+                  <dt className="text-xs text-ed-ink-3">
+                    FY {previousBudget.fiscalYear} ({previousBudget.status})
+                  </dt>
                   <dd className="font-display font-bold text-lg text-ed-ink mt-0.5">
-                    {formatPeso(fy2025.totalAmount)}
+                    {formatPeso(previousBudget.totalAmount)}
+                  </dd>
+                  <dd className="text-xs text-ed-ink-3 mt-1">{previousBudget.legalBasis}</dd>
+                  <dd className="mt-1">
+                    <a
+                      href={previousBudget.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-xs text-ed-navy underline break-all"
+                    >
+                      {sourceLabel(previousBudget.sourceUrl)}
+                    </a>
                   </dd>
                 </div>
                 <div className="p-3.5 rounded-xl bg-ed-paper-2 border border-ed-rule">
-                  <dt className="text-xs text-ed-ink-3">FY 2026 Operative Budget</dt>
+                  <dt className="text-xs text-ed-ink-3">
+                    FY {latestBudget.fiscalYear} ({latestBudget.status})
+                  </dt>
                   <dd className="font-display font-bold text-lg text-ed-navy mt-0.5">
-                    {formatPeso(fy2026.totalAmount)}
+                    {formatPeso(latestBudget.totalAmount)}
                   </dd>
                 </div>
               </dl>
@@ -175,7 +201,14 @@ export default function BudgetPage() {
                 Key Program Allocations, Loans &amp; National/World Bank Grants
               </h2>
             </div>
-            <span className="text-xs text-ed-ink-3">Source: LGU Bayambang SOMA 2026 &amp; Ordinances</span>
+            <a
+              href="https://bayambang.gov.ph/soma-2026/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-xs text-ed-navy underline"
+            >
+              Source: https://bayambang.gov.ph/soma-2026/
+            </a>
           </div>
 
           <div className="overflow-x-auto">

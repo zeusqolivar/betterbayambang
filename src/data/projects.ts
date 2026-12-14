@@ -1,3 +1,5 @@
+import newsRecords from './live/news.json';
+
 export interface MajorProject {
   title: string;
   sector: 'Infrastructure' | 'Education' | 'Agriculture' | 'Health & Social' | 'Clean Energy & Environment' | 'Tourism & Economy';
@@ -100,40 +102,7 @@ export const MAJOR_PROJECTS: MajorProject[] = [
   },
 ];
 
-export const LATEST_NEWS: NewsItem[] = [
-  {
-    date: '2026-11-21',
-    title: 'ISO 9001:2015 Recertification: “ISO Certification Is Our Quiet Revolution”',
-    excerpt:
-      'Bayambang retains its ISO 9001:2015 Quality Management System certification, affirming standardized frontline public service across municipal departments.',
-    sourceUrl: 'https://bayambang.gov.ph/iso-90012015-recertification-mayor-nina-iso-certification-is-our-quiet-revolution/',
-    tag: 'Governance',
-  },
-  {
-    date: '2026-11-21',
-    title: 'Bayambang Receives Silver Award at 2026 GSIS Seal of Protection',
-    excerpt:
-      'Recognized through the General Services Office for safeguarding municipal public assets and ensuring transparent asset insurance coverage.',
-    sourceUrl: 'https://bayambang.gov.ph/bayambang-tumanggap-ng-silver-award-sa-2026-gsis-seal-of-protection/',
-    tag: 'Awards',
-  },
-  {
-    date: '2026-11-21',
-    title: 'KSB Year 9 Brings Free Municipal Services to Manambong Norte, Sur, and Parte',
-    excerpt:
-      'Komprehensibong Serbisyo sa Bayan continues its 9th year of bringing medical consultations, civil registry, and social welfare desks directly to barangays.',
-    sourceUrl: 'https://bayambang.gov.ph/ksb-year-9-muling-nagbigay-ng-serbisyo-sa-manambong-norte-sur-at-parte/',
-    tag: 'Public Service',
-  },
-  {
-    date: '2026-11-21',
-    title: 'Corn-Onion-Rice Farmers Associations Train on Nursery Operations',
-    excerpt:
-      'Municipal Agriculture Office conducts technical nursery management orientation to boost resilience and yield for local crop clusters.',
-    sourceUrl: 'https://bayambang.gov.ph/corn-onion-rice-farmers-assoc-sumabak-sa-orientation-sa-pagpapatakbo-ng-nursery/',
-    tag: 'Agriculture',
-  },
-];
+export const LATEST_NEWS: NewsItem[] = newsRecords;
 
 export const HERITAGE_HIGHLIGHTS = [
   {

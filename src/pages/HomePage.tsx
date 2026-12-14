@@ -22,14 +22,19 @@ import { MUNICIPAL_SERVICES } from '../data/services';
 import { ISSUANCES } from '../data/ordinances';
 import { BPRP_METRICS, LATEST_NEWS } from '../data/projects';
 import SearchModal from '../components/SearchModal';
+import { sourceLabel } from '../lib/sourceLabel';
 
 export default function HomePage() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [heroQuery, setHeroQuery] = useState('');
 
-  const fy2026 = ANNUAL_BUDGETS[0];
-  const fy2025 = ANNUAL_BUDGETS[1];
-  const budgetGrowthPct = (((fy2026.totalAmount - fy2025.totalAmount) / fy2025.totalAmount) * 100).toFixed(1);
+  const latestBudget = ANNUAL_BUDGETS[0];
+  const previousBudget = ANNUAL_BUDGETS[1];
+  const budgetGrowthPct = (
+    ((latestBudget.totalAmount - previousBudget.totalAmount) / previousBudget.totalAmount) *
+    100
+  ).toFixed(1);
+  const formatMillions = (amount: number) => `₱${(amount / 1_000_000).toFixed(2)}M`;
 
   const handleHeroSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -55,7 +60,7 @@ export default function HomePage() {
               <p className="mt-4 text-base sm:text-lg text-blue-100 leading-relaxed max-w-2xl">
                 An independent, volunteer-maintained portal for the{' '}
                 <strong className="text-white font-semibold">1st-Class Municipality of Bayambang, Pangasinan</strong>{' '}
-                (3rd Congressional District). Explore FY 2026 budgets, 30 departments, Sangguniang Bayan ordinances,
+                (3rd Congressional District). Explore FY {latestBudget.fiscalYear} budgets, 30 departments, Sangguniang Bayan ordinances,
                 procurement awards, and all 77 barangays in one place.
               </p>
 
@@ -99,7 +104,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/12 hover:bg-white/20 text-white border border-white/15 transition-colors"
                 >
                   <Landmark className="w-4 h-4 text-emerald-300" />
-                  FY 2026 Budget (₱711.38M)
+                  FY {latestBudget.fiscalYear} Budget ({formatMillions(latestBudget.totalAmount)})
                 </Link>
                 <Link
                   to="/government/barangays"
@@ -130,9 +135,23 @@ export default function HomePage() {
 
                 <dl className="grid grid-cols-2 gap-4 text-sm">
                   <div className="p-3 rounded-xl bg-ed-paper-2 border border-ed-rule">
-                    <dt className="text-xs text-ed-ink-3">FY 2026 Budget</dt>
-                    <dd className="font-display font-bold text-xl text-ed-navy mt-0.5">₱711.38M</dd>
-                    <dd className="text-[11px] text-emerald-700 font-medium">+{budgetGrowthPct}% vs FY 2025</dd>
+                    <dt className="text-xs text-ed-ink-3">FY {latestBudget.fiscalYear} Budget</dt>
+                    <dd className="font-display font-bold text-xl text-ed-navy mt-0.5">
+                      {formatMillions(latestBudget.totalAmount)}
+                    </dd>
+                    <dd className="text-[11px] text-emerald-700 font-medium">
+                      +{budgetGrowthPct}% vs FY {previousBudget.fiscalYear}
+                    </dd>
+                    <dd className="mt-1">
+                      <a
+                        href={latestBudget.sourceUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-[11px] text-ed-navy underline break-all"
+                      >
+                        {sourceLabel(latestBudget.sourceUrl)}
+                      </a>
+                    </dd>
                   </div>
                   <div className="p-3 rounded-xl bg-ed-paper-2 border border-ed-rule">
                     <dt className="text-xs text-ed-ink-3">Population (PSA 2020)</dt>
@@ -276,12 +295,22 @@ export default function HomePage() {
                   Fiscal Transparency
                 </div>
                 <h3 className="font-display font-bold text-xl text-ed-ink mt-2">
-                  FY 2026 Annual Budget: ₱711.38M
+                  FY {latestBudget.fiscalYear} Annual Budget: {formatMillions(latestBudget.totalAmount)}
                 </h3>
                 <p className="text-sm text-ed-ink-3 mt-2 leading-relaxed">
-                  Declared operative by the Sangguniang Panlalawigan on Feb 23, 2026: ₱637.69M General Fund and
-                  ₱73.69M Special Economic Enterprise.
+                  {latestBudget.legalBasis}
+                  {latestBudget.generalFund != null && latestBudget.specialEconomicEnterprise != null
+                    ? `: ${formatMillions(latestBudget.generalFund)} General Fund and ${formatMillions(latestBudget.specialEconomicEnterprise)} Special Economic Enterprise.`
+                    : '.'}
                 </p>
+                <a
+                  href={latestBudget.sourceUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-2 inline-block text-xs text-ed-navy underline break-all"
+                >
+                  {sourceLabel(latestBudget.sourceUrl)}
+                </a>
                 <div className="mt-4 space-y-2.5">
                   {PROCUREMENT_ITEMS.slice(0, 3).map((item) => (
                     <div key={item.id} className="p-3 rounded-xl bg-ed-paper border border-ed-rule text-xs">
@@ -408,7 +437,7 @@ export default function HomePage() {
             <div className="space-y-4">
               {LATEST_NEWS.map((news) => (
                 <a
-                  key={news.title}
+                  key={news.sourceUrl}
                   href={news.sourceUrl}
                   target="_blank"
                   rel="noreferrer"

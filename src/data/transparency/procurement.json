@@ -1,20 +1,28 @@
 {
   "items": [
     {
+      "id": "itb-36993",
+      "type": "Invitation to Bid",
+      "date": "2026-12-08",
+      "title": "INVITATION TO BID FOR THE MONTH OF DECEMBER 28, 2026",
+      "officeOrScope": "Bids and Awards Committee (BAC)",
+      "sourceUrl": "https://bayambang.gov.ph/invitation_to_bid/invitation-to-bid-for-the-month-of-december-28-2026/"
+    },
+    {
+      "id": "noa-36962",
+      "type": "Notice of Award",
+      "date": "2026-12-03",
+      "title": "PURCHASE OF UTILITY/OPERATIONS VEHICLE PICK UP (BRAND NEW 4X4) FOR MDRRMO",
+      "officeOrScope": "MDRRMO",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-utility-operations-vehicle-pick-up-brand-new-4x4-for-mdrrmo/"
+    },
+    {
       "id": "itb-2026-12-22",
       "type": "Invitation to Bid",
       "date": "2026-12-02",
       "title": "Invitation to Bid for the Month of December 22, 2026",
       "officeOrScope": "Bids and Awards Committee (BAC)",
       "sourceUrl": "https://bayambang.gov.ph/invitation_to_bid/invitation-to-bid-for-the-month-of-december-22-2026/"
-    },
-    {
-      "id": "noa-36130",
-      "type": "Notice of Award",
-      "date": "2026-11-12",
-      "title": "Supply, Delivery, Installation, and Commissioning of Inverter Type Air Conditioning Units (IAS, Agriculture Office, and Engineering Office) (Re-bid)",
-      "officeOrScope": "IAS, Agriculture & Engineering Offices",
-      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/supply-delivery-installation-and-commissioning-of-inverter-type-air-conditioning-units-ias-agriculture-office-and-engineering-office-re-bid/"
     },
     {
       "id": "noa-36111",
@@ -25,12 +33,12 @@
       "sourceUrl": "https://bayambang.gov.ph/notice_of_award/delivery-of-supplies-installation-of-cctv-cameras-for-mswd-dswd-and-training-center-building/"
     },
     {
-      "id": "noa-35301",
+      "id": "noa-36130",
       "type": "Notice of Award",
-      "date": "2026-11-09",
-      "title": "Road Widening of Bonifacio Street at Brgy. Zone II (Negotiated)",
-      "officeOrScope": "Infrastructure · Brgy. Zone II",
-      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/road-widening-of-bonifacio-street-at-brgy-zone-ii-negotiated/"
+      "date": "2026-11-12",
+      "title": "Supply, Delivery, Installation, and Commissioning of Inverter Type Air Conditioning Units (IAS, Agriculture Office, and Engineering Office) (Re-bid)",
+      "officeOrScope": "IAS, Agriculture & Engineering Offices",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/supply-delivery-installation-and-commissioning-of-inverter-type-air-conditioning-units-ias-agriculture-office-and-engineering-office-re-bid/"
     },
     {
       "id": "noa-35167",
@@ -39,6 +47,22 @@
       "title": "Purchase of IT Equipment for Various Offices and Various Public Schools in Bayambang (Re-bid)",
       "officeOrScope": "ICTO & Public Schools",
       "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-it-equipment-for-various-offices-and-various-public-school-in-bayambang-re-bid/"
+    },
+    {
+      "id": "noa-35179",
+      "type": "Notice of Award",
+      "date": "2026-11-09",
+      "title": "PURCHASE OF MONOBLOCK CHAIRS FOR VMO",
+      "officeOrScope": "VMO",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-monoblock-chairs-for-vmo/"
+    },
+    {
+      "id": "noa-35301",
+      "type": "Notice of Award",
+      "date": "2026-11-09",
+      "title": "Road Widening of Bonifacio Street at Brgy. Zone II (Negotiated)",
+      "officeOrScope": "Infrastructure · Brgy. Zone II",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/road-widening-of-bonifacio-street-at-brgy-zone-ii-negotiated/"
     },
     {
       "id": "noa-34893",
@@ -73,12 +97,44 @@
       "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-text-books-for-bayambang-polytechnic-college-bpc-negotiated/"
     },
     {
+      "id": "itb-33566",
+      "type": "Invitation to Bid",
+      "date": "2026-10-14",
+      "title": "Invitation to Bid for the Month of November 4, 2026",
+      "officeOrScope": "Bids and Awards Committee (BAC)",
+      "sourceUrl": "https://bayambang.gov.ph/invitation_to_bid/invitation-to-bid-for-the-month-of-november-4-2026/"
+    },
+    {
       "id": "noa-33351",
       "type": "Notice of Award",
       "date": "2026-10-14",
       "title": "Procurement of Premium Rice (RBL) for Assistance to Indigent Individuals or Families (AIIF) — Rice Distribution Project",
       "officeOrScope": "MSWDO / Social Welfare",
       "sourceUrl": "https://bayambang.gov.ph/notice_of_award/procurement-of-premium-rice-rbl-for-the-assistance-to-indigent-individuals-or-families-aiif-food-assistance-rice-distribution-project/"
+    },
+    {
+      "id": "noa-33672",
+      "type": "Notice of Award",
+      "date": "2026-10-14",
+      "title": "PURCHASE OF IT EQUIPMENT FOR VARIOUS OFFICES (NEGOTIATED)",
+      "officeOrScope": "VARIOUS OFFICES",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-it-equipment-for-various-offices-negotiated/"
+    },
+    {
+      "id": "noa-33666",
+      "type": "Notice of Award",
+      "date": "2026-10-14",
+      "title": "PURCHASE OF IT EQUIPMENT FOR VARIOUS OFFICES FOR 3RD QUARTER (NEGOTIATED)",
+      "officeOrScope": "VARIOUS OFFICES FOR 3RD QUARTER",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-it-equipment-for-various-offices-for-3rd-quarter-negotiated/"
+    },
+    {
+      "id": "noa-35298",
+      "type": "Notice of Award",
+      "date": "2026-10-14",
+      "title": "PURCHASE OF IT EQUIPMENT FOR VARIOUS OFFICES FOR 3RD QUARTER (NEGOTIATED)",
+      "officeOrScope": "VARIOUS OFFICES FOR 3RD QUARTER",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-it-equipment-for-various-offices-for-3rd-quarter-negotiated-2/"
     },
     {
       "id": "itb-sagip-saka",
@@ -97,6 +153,14 @@
       "sourceUrl": "https://bayambang.gov.ph/notice_of_award/construction-of-multi-purpose-covered-court-brgy-sancagulis/"
     },
     {
+      "id": "itb-32878",
+      "type": "Invitation to Bid",
+      "date": "2026-09-29",
+      "title": "INVITATION TO BID FOR THE MONTH OF OCTOBER",
+      "officeOrScope": "Bids and Awards Committee (BAC)",
+      "sourceUrl": "https://bayambang.gov.ph/invitation_to_bid/invitation-to-bid-for-the-month-of-october/"
+    },
+    {
       "id": "noa-33071",
       "type": "Notice of Award",
       "date": "2026-09-23",
@@ -113,12 +177,68 @@
       "sourceUrl": "https://bayambang.gov.ph/notice_of_award/procurement-of-outboard-motor-for-mdrrmo/"
     },
     {
+      "id": "noa-34305",
+      "type": "Notice of Award",
+      "date": "2026-09-22",
+      "title": "PURCHASE OF IT EQUIPMENT FOR ASSESSOR’S OFFICE (NEGOTIATED)",
+      "officeOrScope": "ASSESSOR’S OFFICE",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-it-equipment-for-assessors-office-negotiated/"
+    },
+    {
+      "id": "noa-32874",
+      "type": "Notice of Award",
+      "date": "2026-09-18",
+      "title": "PURCHASE OF MEDICINES FOR RHU-I",
+      "officeOrScope": "RHU-I",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/purchase-of-medicines-for-rhu-i/"
+    },
+    {
+      "id": "noa-32383",
+      "type": "Notice of Award",
+      "date": "2026-09-14",
+      "title": "SUPPLY AND DELIVERY OF CONSTRUCTION MATERIALS FOR THE CONSTRUCTION OF 3 UNITS MAKESHIFT ROOM FOR TAMPOG ELEMENTARY SCHOOL (RE-BID)",
+      "officeOrScope": "THE CONSTRUCTION OF 3 UNITS MAKESHIFT ROOM FOR TAMPOG ELEMENTARY SCHOOL",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/supply-and-delivery-of-construction-materials-for-the-construction-of-3-units-makeshift-room-for-tampog-elementary-school-re-bid/"
+    },
+    {
+      "id": "itb-31461",
+      "type": "Invitation to Bid",
+      "date": "2026-08-04",
+      "title": "Invitation to Bid for the Month of August",
+      "officeOrScope": "Bids and Awards Committee (BAC)",
+      "sourceUrl": "https://bayambang.gov.ph/invitation_to_bid/invitation-to-bid-for-the-month-of-august/"
+    },
+    {
       "id": "app-2026-supp2",
       "type": "Annual Procurement Plan",
       "date": "2026-07-30",
       "title": "Supplemental Annual Procurement Plan (APP) No. 2 for FY 2026",
       "officeOrScope": "Municipal Government of Bayambang",
       "sourceUrl": "https://bayambang.gov.ph/app_2026/supplemental-annual-procurement-plan-no-2-for-fy-2026/"
+    },
+    {
+      "id": "noa-31468",
+      "type": "Notice of Award",
+      "date": "2026-07-22",
+      "title": "SUPPLY, DELIVERY, AND INSTALLATION OF ROAD PLASTIC BARRIERS (BONIFACIO STREET – RIZAL AVENUE INTERSECTION, MAIN INTERSECTION AND MH DEL PILAR STREET – RIZAL AVENUE INTERSECTION)",
+      "officeOrScope": "Bids and Awards Committee (BAC)",
+      "sourceUrl": "https://bayambang.gov.ph/notice_of_award/supply-delivery-and-installation-of-road-plastic-barriers-bonifacio-street-rizal-avenue-intersection-main-intersection-and-mh-del-pilar-street-rizal-avenue-intersection/"
+    },
+    {
+      "id": "itb-29258",
+      "type": "Invitation to Bid",
+      "date": "2026-05-26",
+      "title": "INVITATION TO BID FOR THE MONTH OF JUNE 15, 2026",
+      "officeOrScope": "Bids and Awards Committee (BAC)",
+      "sourceUrl": "https://bayambang.gov.ph/invitation_to_bid/invitation-to-bid-for-the-month-of-june-15-2026/"
+    },
+    {
+      "id": "app-25936",
+      "type": "Annual Procurement Plan",
+      "date": "2026-01-30",
+      "title": "Annual Procurement Plan 2026",
+      "officeOrScope": "Municipal Government of Bayambang",
+      "sourceUrl": "https://bayambang.gov.ph/app/annual-procurement-plan-2026/"
     }
   ],
   "livePhilgepsIndex": "Placeholder — Meilisearch / PhilGEPS live index is not connected in this build."

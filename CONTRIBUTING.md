@@ -8,7 +8,8 @@ All structured municipal data lives under `src/data/`:
 - `src/data/municipality.ts` — General facts, hotlines, awards, history, and BetterLGU guide metadata
 - `src/data/officials.ts` — Executive leadership, Sangguniang Bayan members, and 30 Department Heads
 - `src/data/barangays.ts` — All 77 barangays grouped by District 1–9 with Barangay & SK Chairmen
-- `src/data/budget.ts` — FY 2025 & FY 2026 annual budgets, SOMA grants, and 2026 procurement notices
+- `src/data/budget.ts` — annual budgets, SOMA grants, and procurement notices. Budgets and procurement notices are loaded from `src/data/live/`
+- `src/data/live/` — news, budgets, and procurement JSON updated by `npm run refresh:facts`. Gaps stay in `refresh-report.json`
 - `src/data/ordinances.ts` — Municipal Ordinances and Executive Orders
 - `src/data/services.ts` — Frontline municipal services and e-service links
 - `src/data/projects.ts` — BPRP 2018–2028 metrics, infrastructure, agriculture, social programs, and news

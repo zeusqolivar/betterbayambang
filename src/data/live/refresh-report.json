@@ -40,7 +40,7 @@
     {
       "source": "Department of Budget and Management",
       "url": "https://www.dbm.gov.ph/",
-      "reason": "Automated fetch failed. Last good figures were kept."
+      "reason": "No Bayambang SAAOB figure was read. A full SAAOB series was not added."
     },
     {
       "source": "Department of Public Works and Highways",

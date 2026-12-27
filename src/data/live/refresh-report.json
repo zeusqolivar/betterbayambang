@@ -6,31 +6,36 @@
   ],
   "gaps": [
     {
-      "topic": "Annual budgets",
-      "detail": "The official budget articles did not load. Stored peso amounts, legal basis text, and status were kept.",
+      "topic": "FY 2026 operative status",
+      "detail": "The stored legal basis mentions an operative declaration that the confirming LGU article does not restate. The stored legal basis was left unchanged.",
+      "sourceUrl": "https://bayambang.gov.ph/annual-budget-at-aip-ng-lgu-bayambang-aprubado-sa-committee-hearing-ng-sp/"
+    },
+    {
+      "topic": "Newer annual budget",
+      "detail": "No approved municipal annual budget newer than FY 2026 with a centavo total was found on bayambang.gov.ph.",
       "sourceUrl": "https://bayambang.gov.ph/"
     },
     {
-      "topic": "Latest news",
-      "detail": "The official news feed did not load. Existing headlines were kept.",
-      "sourceUrl": "https://bayambang.gov.ph/news/"
+      "topic": "Older procurement plans",
+      "detail": "Indicative annual procurement plans, and plans whose title does not state 2026, were not added. Plans already stored were kept.",
+      "sourceUrl": "https://bayambang.gov.ph/app/"
     },
     {
-      "topic": "Local projects",
-      "detail": "The SOMA 2026 page did not load. Stored project amounts were kept.",
+      "topic": "San Gabriel II–Pantol farm-to-market road",
+      "detail": "SOMA 2026 states both a ₱284-million Phase 2 figure and a P319.18-million road opening and concreting figure. The stored ₱319,180,000 was left in place because the page does not say one replaces the other.",
       "sourceUrl": "https://bayambang.gov.ph/soma-2026/"
     },
     {
-      "topic": "Procurement notices",
-      "detail": "The official bids feed did not load. Stored notices were kept.",
-      "sourceUrl": "https://bayambang.gov.ph/bids-and-awards/"
+      "topic": "Wawa Bridge",
+      "detail": "SOMA 2026 describes DPWH funding as approximately 300 million pesos. The stored ~₱300,000,000 was not replaced with an exact centavo amount.",
+      "sourceUrl": "https://bayambang.gov.ph/soma-2026/"
     }
   ],
   "skippedSources": [
     {
       "source": "Bureau of Local Government Finance",
       "url": "https://blgf.gov.ph/",
-      "reason": "No Bayambang budget figure was read. Stored budget amounts were kept."
+      "reason": "Automated fetch failed. Last good figures were kept."
     },
     {
       "source": "Commission on Audit",

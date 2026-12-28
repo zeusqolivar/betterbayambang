@@ -35,7 +35,7 @@
     {
       "source": "Bureau of Local Government Finance",
       "url": "https://blgf.gov.ph/",
-      "reason": "Automated fetch failed. Last good figures were kept."
+      "reason": "No Bayambang budget figure was read. Stored budget amounts were kept."
     },
     {
       "source": "Commission on Audit",

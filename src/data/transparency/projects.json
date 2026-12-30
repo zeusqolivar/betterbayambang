@@ -93,6 +93,13 @@
   ],
   "news": [
     {
+      "date": "2026-12-29",
+      "title": "BPSO at TFD, Namahagi ng Munting Regalo sa mga Ambulant Vendor",
+      "excerpt": "Naghatid ng munting pamasko ang Bayambang Public Safety Office (BPSO) at Task Force Disiplina (TFD) sa mga ambulant vendor kahapon, Disyembre 17, bilang simpleng paraan ng pagbibigay-pasaya at pagpapakita ng pagpapahalaga sa kanilang sektor. (RSO; BPSO)",
+      "sourceUrl": "https://bayambang.gov.ph/bpso-at-tfd-namahagi-ng-munting-regalo-sa-mga-ambulant-vendor/",
+      "tag": "Good Governance"
+    },
+    {
       "date": "2026-12-26",
       "title": "Solo Parents, Binigyan ng Oryentasyon ng MSWDO kasama ang PhilHealth at PAO; Subsidy, Ipinamahagi",
       "excerpt": "Nagsagawa ang Municipal Social Welfare and Development Office (MSWDO) ng Solo Parent Orientation na naglalayong higit na mapalawak ang kaalaman ng mga solo parent hinggil sa kanilang mga karapatan, benepisyo, at mga serbisyong maaari nilang matanggap mula sa pamahalaan. Nakiisa sa aktibidad ang mga kinatawan ng Philippine Health Insurance Corporation (PhilHealth) at Public Attorney’s Office […]",
@@ -112,13 +119,6 @@
       "excerpt": "Matagumpay na nagsagawa ng Community Fire Auxiliary Group (CFAG) Training ang mga tauhan ng Bayambang Fire Station, sa pangunguna ni Bayambang Municipal Fire Marshal, FSInsp. Raymond C. Palisoc, kasama ang panauhing tagapagsalita na si G. Magno Bautista, kinatawan ng Municipal Local Government Operations Officer (MLGOO), sa Brgy. San Vicente. Dinaluhan ito ng mga kinatawan mula […]",
       "sourceUrl": "https://bayambang.gov.ph/community-fire-auxiliary-group-cfag-training-isinagawa-ng-bfp-sa-san-vicente/",
       "tag": "Disaster Resiliency"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Bayambang MPS, Ginawaran ng Silver Eagle Award",
-      "excerpt": "Kinilala ang Bayambang Municipal Police Station (MPS) bilang Silver Eagle Awardee matapos nitong makamit ang proficient status sa ilalim ng Performance Governance System (PGS), sa pamumuno ni PNP-Bayambang Chief, PLtCol. Rommel Bagsic. Kasama rin niyang tumanggap ng parangal si Hon. Rodelito Bautista, IOC ng Liga ng mga Barangay. Pagkilala ito sa mahusay na pamamahala, epektibong […]",
-      "sourceUrl": "https://bayambang.gov.ph/bayambang-mps-ginawaran-ng-silver-eagle-award/",
-      "tag": "Awards & Recognition"
     }
   ],
   "dpwhLiveFeed": "Placeholder — the template DPWH Meilisearch feed is not connected. Listed projects are the local records already in this repository."
